@@ -71,7 +71,6 @@ TVBS HD,http://50.7.233.114:8278/tvbs/playlist.m3u8
 EYETV 戏剧,http://50.7.233.114:8278/eyetvxiju_twn/playlist.m3u8
 东森幼幼 Yoyo TV,http://50.7.233.114:8278/yoyo_twn/playlist.m3u8
 美亚电影,http://50.7.233.114:8278/meiyamovie_twn/playlist.m3u8
-爱尔达戏剧台,http://50.7.233.114:8278/eltadrama_twn/playlist.m3u8
 東森財經新聞 ETTV Business,http://50.7.233.114:8278/ettvcaijing_twn/playlist.m3u8
 中天新聞 CTI News,http://50.7.233.114:8278/ctinews/playlist.m3u8
 非凡新聞台,http://50.7.233.114:8278/feifannews_twn/playlist.m3u8
@@ -187,7 +186,6 @@ Fashion TV,http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
 BBC Earth HD,http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
 新闻,#genre#
 CBSN HD,http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
-Fox News,http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
 Al-Jazeera,http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
 Bloomberg News,http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
 新加坡,#genre#
@@ -202,149 +200,152 @@ Momo TV,http://50.7.233.114:8278/momo1_twn/playlist.m3u8
 MiaoMi,http://50.7.233.114:8278/MiaoMi/playlist.m3u8
 央视频道,#genre#
 CCTV1 综合,http://139.227.221.198:85/tsfile/live/0001_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV1 综合,http://111.59.24.227:8181/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV1 综合,http://221.7.49.226:50085/tsfile/live/0001_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV1 综合,http://116.128.243.121:85/tsfile/live/5/1000.m3u8?key=txiptv
+CCTV2 财经,http://139.227.221.198:85/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV2 财经,http://112.123.243.37:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV2 财经,http://221.7.49.226:50085/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3 综艺,http://139.227.221.198:85/tsfile/live/0003_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV2 财经,http://111.59.24.227:8181/tsfile/live/0002_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV3 综艺,http://153.0.171.163:9901/tsfile/live/1002_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV3 综艺,http://183.94.146.79:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV3 综艺,http://116.128.243.121:85/tsfile/live/13/1002.m3u8?key=txiptv
-CCTV4 中文国际,http://139.227.221.198:85/tsfile/live/0004_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV3 综艺,http://221.7.49.226:50085/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV4 中文国际,http://183.94.146.79:9901/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4 中文国际,http://111.59.24.227:8181/tsfile/live/0004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV4 中文国际,http://116.128.243.121:85/tsfile/live/17/1003.m3u8?key=txiptv
+CCTV5 体育,http://110.72.86.31:808/hls/38/index.m3u8
 CCTV5 体育,http://139.227.221.198:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV5 体育,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV5 体育,http://120.237.39.10:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&down=1
+CCTV5 体育,http://153.0.171.163:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5+ 体育赛事,http://120.237.39.10:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&down=1
 CCTV5+ 体育赛事,http://110.72.86.31:808/hls/14/index.m3u8
-CCTV6 电影,http://112.123.243.37:50085/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV6 电影,http://139.227.221.198:85/tsfile/live/0006_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV6 电影,http://120.237.39.10:9901/tsfile/live/1021_1.m3u8?key=txiptv&playlive=1&down=1
+CCTV6 电影,http://153.0.171.163:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6 电影,http://221.7.49.226:50085/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV6 电影,http://183.94.146.79:9901/tsfile/live/0006_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV7 国防军事,http://139.227.221.198:85/tsfile/live/0007_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV7 国防军事,http://120.237.39.10:9901/tsfile/live/1022_1.m3u8?key=txiptv&playlive=1&down=1
-CCTV7 国防军事,http://110.72.86.31:808/hls/5/index.m3u8
+CCTV7 国防军事,http://183.94.146.79:9901/tsfile/live/0007_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8 电视剧,http://139.227.221.198:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV8 电视剧,http://221.7.49.226:50085/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV8 电视剧,http://110.72.86.31:808/hls/40/index.m3u8
 CCTV9 纪录,http://139.227.221.198:85/tsfile/live/0009_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV9 纪录,http://112.123.243.37:50085/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV9 纪录,http://120.237.39.10:9901/tsfile/live/1024_1.m3u8?key=txiptv&playlive=1&down=1
-CCTV10 科教,http://112.123.243.37:50085/tsfile/live/0011_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV9 纪录,http://183.94.146.79:9901/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV9 纪录,http://221.7.49.226:50085/tsfile/live/0009_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV10 科教,http://139.227.221.198:85/tsfile/live/0010_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV10 科教,http://120.237.39.10:9901/tsfile/live/1025_1.m3u8?key=txiptv&playlive=1&down=1
-CCTV11 戏曲,http://120.237.39.10:9901/tsfile/live/1026_1.m3u8?key=txiptv&playlive=1&down=1
-CCTV12 社会与法,http://112.123.243.37:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV12 社会与法,http://139.227.221.198:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV10 科教,http://116.128.243.121:85/tsfile/live/41/1009.m3u8?key=txiptv
+CCTV10 科教,http://183.94.146.79:9901/tsfile/live/0010_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV11 戏曲,http://183.94.146.79:9901/tsfile/live/0011_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV11 戏曲,http://116.128.243.121:85/tsfile/live/45/1010.m3u8?key=txiptv
 CCTV12 社会与法,http://221.7.49.226:50085/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV13 新闻,http://112.123.243.37:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV12 社会与法,http://183.94.146.79:9901/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV13 新闻,http://139.227.221.198:85/tsfile/live/0013_1.m3u8?key=txiptv&playlive=0&authid=0
 CCTV13 新闻,http://120.237.39.10:9901/tsfile/live/1028_1.m3u8?key=txiptv&playlive=1&down=1
-CCTV14 少儿,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14 少儿,http://139.227.221.198:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14 少儿,http://221.7.49.226:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV15 音乐,http://139.227.221.198:85/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
+CCTV13 新闻,http://221.7.49.226:50085/tsfile/live/0013_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV14 少儿,http://183.94.146.79:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV14 少儿,http://116.128.243.121:85/tsfile/live/57/1013.m3u8?key=txiptv
+CCTV15 音乐,http://116.128.243.121:85/tsfile/live/61/1014.m3u8?key=txiptv
 CCTV16 奥林匹克,http://221.7.49.226:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
 CCTV17 农业农村,http://221.7.49.226:50085/tsfile/live/0019_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV17 农业农村,http://198.204.228.26/live/cctv17hd.m3u8
 CCTV 兵器科技,http://ak.cj022.com:10080/udp/225.1.2.166:5002
 CCTV 风云音乐,http://221.7.49.226:50085/tsfile/live/0017_8.m3u8?key=txiptv&playlive=1&authid=0
 CCTV 第一剧场,http://ak.cj022.com:10080/udp/225.1.2.175:5002
-CCTV 风云足球,http://ak.cj022.com:10080/udp/225.1.2.168:5002
-CCTV 风云剧场,http://ak.cj022.com:10080/udp/225.1.2.174:5002
-CCTV 怀旧剧场,http://ak.cj022.com:10080/udp/225.1.2.173:5002
-CCTV 卫生健康,http://198.204.228.26/live/wsjk.m3u8
+CCTV 风云足球,http://198.204.228.26/live/fyzq.m3u8
+CCTV 风云剧场,http://221.7.49.226:50085/tsfile/live/0017_7.m3u8?key=txiptv&playlive=1&authid=0
+CCTV 怀旧剧场,http://198.204.228.26/live/hjjc.m3u8
 CCTV 电视指南,http://ak.cj022.com:10080/udp/225.1.2.167:5002
 CCTV 女性时尚,http://ak.cj022.com:10080/udp/225.1.2.172:5002
 CCTV 世界地理,http://ak.cj022.com:10080/udp/225.1.2.171:5002
 CCTV 央视台球,http://ak.cj022.com:10080/udp/225.1.2.170:5002
-CCTV 高尔夫·网球,http://ak.cj022.com:10080/udp/225.1.2.169:5002
 CCTV 央视文化精品,http://ak.cj022.com:10080/udp/225.1.2.177:5002
-中央新影 老故事,http://ak.cj022.com:10080/udp/225.1.1.188:5002
-中央新影 中学生,http://ak.cj022.com:10080/udp/225.1.1.193:5002
 CETV1,http://120.237.39.10:9901/tsfile/live/1039_1.m3u8?key=txiptv&playlive=1&down=1
 CETV早期教育,http://ak.cj022.com:10080/udp/225.1.2.207:5002
 CGTN纪录,https://english-livebkali.cgtn.com/live/doccgtn_0.m3u8
+中国天气,http://221.7.49.226:50085/tsfile/live/0018_8.m3u8?key=txiptv&playlive=1&authid=0
 中国天气,http://ak.cj022.com:10080/udp/225.1.2.119:5002
 卫视频道,#genre#
 北京卫视,http://139.227.221.198:85/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
 北京卫视,http://183.94.146.79:9901/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
 北京卫视,http://111.59.24.227:8181/tsfile/live/0122_1.m3u8?key=txiptv&playlive=1&authid=0
+东方卫视,http://139.227.221.198:85/tsfile/live/0107_1.m3u8?key=txiptv&playlive=0&authid=0
+东方卫视,http://183.94.146.79:9901/tsfile/live/0125_2.m3u8?key=txiptv&playlive=1&authid=0
 东方卫视,http://110.72.86.31:808/hls/1004/index.m3u8
-东方卫视,http://120.237.39.10:9901/tsfile/live/1047_1.m3u8?key=txiptv&playlive=1&down=1
 广东卫视,http://139.227.221.198:85/tsfile/live/0125_1.m3u8?key=txiptv&playlive=0&authid=0
 广东卫视,http://112.123.243.37:50085/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
 广东卫视,http://120.237.39.10:9901/tsfile/live/1009_1.m3u8?key=txiptv&playlive=1&down=1
-深圳卫视,http://139.227.221.198:85/tsfile/live/0126_1.m3u8?key=txiptv&playlive=0&authid=0
-深圳卫视,http://112.123.243.37:50085/tsfile/live/1000_1.m3u8?key=txiptv&playlive=0&authid=0
-深圳卫视,http://120.237.39.10:9901/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&down=1
-浙江卫视,http://139.227.221.198:85/tsfile/live/0124_1.m3u8?key=txiptv&playlive=0&authid=0
-浙江卫视,http://120.237.39.10:9901/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&down=1
+深圳卫视,http://183.94.146.79:9901/tsfile/live/0123_2.m3u8?key=txiptv&playlive=1&authid=0
+深圳卫视,http://111.59.24.227:8181/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+深圳卫视,http://110.72.86.31:808/hls/1008/index.m3u8
 浙江卫视,http://221.7.49.226:50085/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-江苏卫视,http://120.237.39.10:9901/tsfile/live/1046_1.m3u8?key=txiptv&playlive=1&down=1
-江苏卫视,http://112.123.243.37:50085/tsfile/live/0017_1.m3u8?key=txiptv&playlive=0&authid=0
+浙江卫视,http://111.59.24.227:8181/tsfile/live/0124_2.m3u8?key=txiptv&playlive=1&authid=0
+浙江卫视,http://110.72.86.31:808/hls/1006/index.m3u8
 江苏卫视,http://139.227.221.198:85/tsfile/live/0127_1.m3u8?key=txiptv&playlive=0&authid=0
-湖南卫视,http://139.227.221.198:85/tsfile/live/0128_1.m3u8?key=txiptv&playlive=0&authid=0
-湖南卫视,http://183.94.146.79:9901/tsfile/live/0128_2.m3u8?key=txiptv&playlive=1&authid=0
+江苏卫视,http://183.94.146.79:9901/tsfile/live/0127_2.m3u8?key=txiptv&playlive=1&authid=0
+江苏卫视,http://221.7.49.226:50085/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
+湖南卫视,http://112.123.243.37:50085/tsfile/live/1002_1.m3u8?key=txiptv&playlive=0&authid=0
+湖南卫视,http://120.237.39.10:9901/tsfile/live/1044_1.m3u8?key=txiptv&playlive=1&down=1
 湖南卫视,http://110.72.86.31:808/hls/1003/index.m3u8
-山东卫视,http://112.123.243.37:50085/tsfile/live/0122_1.m3u8?key=txiptv&playlive=0&authid=0
-山东卫视,http://139.227.221.198:85/tsfile/live/0131_1.m3u8?key=txiptv&playlive=0&authid=0
-山东卫视,http://110.72.86.31:808/hls/1011/index.m3u8
-四川卫视,http://111.59.24.227:8181/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+山东卫视,http://116.128.243.121:85/tsfile/live/109/1026.m3u8?key=txiptv
+山东卫视,http://221.7.49.226:50085/tsfile/live/0131_1.m3u8?key=txiptv&playlive=1&authid=0
+山东卫视,http://183.94.146.79:9901/tsfile/live/0137_1.m3u8?key=txiptv&playlive=1&authid=0
+四川卫视,http://116.128.243.121:85/tsfile/live/125/1030.m3u8?key=txiptv
 四川卫视,http://221.7.49.226:50085/tsfile/live/0123_1.m3u8?key=txiptv&playlive=1&authid=0
+河南卫视,http://116.128.243.121:85/tsfile/live/141/1034.m3u8?key=txiptv
 河南卫视,http://221.7.49.226:50085/tsfile/live/0139_1.m3u8?key=txiptv&playlive=1&authid=0
-河南卫视,http://120.237.39.10:9901/tsfile/live/1055_1.m3u8?key=txiptv&playlive=1&down=1
-广西卫视,http://110.72.86.31:808/hls/204/index.m3u8
-广西卫视,http://110.72.86.31:808/hls/334/index.m3u8
-广西卫视,http://110.72.86.31:808/hls/201/index.m3u8
+广西卫视,http://110.72.86.31:808/hls/9/index.m3u8
+广西卫视,http://120.237.39.10:9901/tsfile/live/1054_1.m3u8?key=txiptv&playlive=1&down=1
+广西卫视,http://110.72.86.31:808/hls/206/index.m3u8
 湖北卫视,http://112.123.243.37:50085/tsfile/live/1001_1.m3u8?key=txiptv&playlive=0&authid=0
-湖北卫视,http://183.94.146.79:9901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-湖北卫视,http://221.7.49.226:50085/tsfile/live/0132_1.m3u8?key=txiptv&playlive=1&authid=0
-河北卫视,http://139.227.221.198:85/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
+湖北卫视,http://139.227.221.198:85/tsfile/live/0132_1.m3u8?key=txiptv&playlive=0&authid=0
+湖北卫视,http://183.94.146.79:9901/tsfile/live/0127_1.m3u8?key=txiptv&playlive=1&authid=0
 河北卫视,http://221.7.49.226:50085/tsfile/live/0117_1.m3u8?key=txiptv&playlive=1&authid=0
-重庆卫视,http://139.227.221.198:85/tsfile/live/0142_1.m3u8?key=txiptv&playlive=0&authid=0
-天津卫视,http://139.227.221.198:85/tsfile/live/0135_1.m3u8?key=txiptv&playlive=0&authid=0
+河北卫视,http://116.128.243.121:85/tsfile/live/137/1033.m3u8?key=txiptv
+安徽卫视,http://139.227.221.198:85/tsfile/live/0130_1.m3u8?key=txiptv&playlive=0&authid=0
+安徽卫视,http://183.94.146.79:9901/tsfile/live/0121_2.m3u8?key=txiptv&playlive=1&authid=0
+天津卫视,http://183.94.146.79:9901/tsfile/live/0132_2.m3u8?key=txiptv&playlive=1&authid=0
 天津卫视,http://110.72.86.31:808/hls/1009/index.m3u8
+天津卫视,http://116.128.243.121:85/tsfile/live/117/1028.m3u8?key=txiptv
+东南卫视,http://139.227.221.198:85/tsfile/live/0137_1.m3u8?key=txiptv&playlive=0&authid=0
 贵州卫视,http://120.237.39.10:9901/tsfile/live/1052_1.m3u8?key=txiptv&playlive=1&down=1
-贵州卫视,http://198.204.228.26/live/gzwshd.m3u8
-云南卫视,http://120.237.39.10:9901/tsfile/live/1056_1.m3u8?key=txiptv&playlive=1&down=1
 云南卫视,http://221.7.49.226:50085/tsfile/live/0119_1.m3u8?key=txiptv&playlive=1&authid=0
 海南卫视,http://139.227.221.198:85/tsfile/live/0114_1.m3u8?key=txiptv&playlive=0&authid=0
 海南卫视,http://110.72.86.31:808/hls/1/index.m3u8
+海南卫视,http://116.128.243.121:85/tsfile/live/145/1035.m3u8?key=txiptv
 江西卫视,http://221.7.49.226:50085/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-山西卫视,http://ak.cj022.com:10080/udp/225.1.1.50:5002
+江西卫视,http://198.204.228.26/live/jxwshd.m3u8
+山西卫视,http://198.204.228.26/live/sxwshd.m3u8
+陕西卫视,http://222.71.55.147:85/tsfile/live/0136_1.m3u8?key=txiptv&playlive=0&authid=0
 新疆卫视,http://222.71.55.147:85/tsfile/live/0110_1.m3u8?key=txiptv&playlive=0&authid=0
 西藏卫视,http://222.71.55.147:85/tsfile/live/0111_1.m3u8?key=txiptv&playlive=0&authid=0
-内蒙古卫视,http://ak.cj022.com:10080/udp/225.1.1.32:5002
+内蒙古卫视,http://222.71.55.147:85/tsfile/live/0109_1.m3u8?key=txiptv&playlive=0&authid=0
+内蒙古卫视,http://198.204.228.26/live/nmgws.m3u8
 宁夏卫视,http://222.71.55.147:85/tsfile/live/0112_1.m3u8?key=txiptv&playlive=0&authid=0
 黑龙江卫视,http://120.237.39.10:9901/tsfile/live/1049_1.m3u8?key=txiptv&playlive=1&down=1
 黑龙江卫视,http://221.7.49.226:50085/tsfile/live/0143_1.m3u8?key=txiptv&playlive=1&authid=0
-辽宁卫视,http://139.227.221.198:85/tsfile/live/0121_1.m3u8?key=txiptv&playlive=0&authid=0
+黑龙江卫视,http://116.128.243.121:85/tsfile/live/113/1027.m3u8?key=txiptv
+辽宁卫视,http://111.59.24.227:8181/tsfile/live/0121_1.m3u8?key=txiptv&playlive=1&authid=0
 辽宁卫视,http://110.72.86.31:808/hls/2/index.m3u8
+辽宁卫视,http://183.94.146.79:9901/tsfile/live/1000_1.m3u8?key=txiptv&playlive=1&authid=0
 兵团卫视,http://222.71.55.147:85/tsfile/live/0115_1.m3u8?key=txiptv&playlive=0&authid=0
 延边卫视,https://srs.iyb983.cn:443/video/CYS/index.m3u8
-大湾区卫视,http://198.204.228.26/live/nfws.m3u8
+大湾区卫视,http://120.237.39.10:9901/tsfile/live/1012_1.m3u8?key=txiptv&playlive=1&down=1
 4K专区,#genre#
-CCTV4K 超高清,http://198.204.228.26/live/cctv4k.m3u8
-CCTV8K 超高清,http://198.204.228.26/live/cctv8k.m3u8
 深圳卫视4K,http://livepull-tcyzb.sztv.com.cn/4KBack.m3u8
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
 江苏卫视4K,http://8.138.7.223/tv/jsws4k.php
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 多彩文体4K,http://ak.cj022.com:10080/udp/225.1.1.139:5002
 体育频道,#genre#
+CCTV5 体育,http://110.72.86.31:808/hls/38/index.m3u8
 CCTV5 体育,http://139.227.221.198:85/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV5 体育,http://112.123.243.37:50085/tsfile/live/0005_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV5 体育,http://120.237.39.10:9901/tsfile/live/1019_1.m3u8?key=txiptv&playlive=1&down=1
+CCTV5 体育,http://153.0.171.163:9901/tsfile/live/1004_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV5+ 体育赛事,http://120.237.39.10:9901/tsfile/live/1020_1.m3u8?key=txiptv&playlive=1&down=1
 CCTV5+ 体育赛事,http://110.72.86.31:808/hls/14/index.m3u8
 CCTV16 奥林匹克,http://221.7.49.226:50085/tsfile/live/0016_1.m3u8?key=txiptv&playlive=1&authid=0
-CCTV 风云足球,http://ak.cj022.com:10080/udp/225.1.2.168:5002
+CCTV 风云足球,http://198.204.228.26/live/fyzq.m3u8
 CCTV 央视台球,http://ak.cj022.com:10080/udp/225.1.2.170:5002
-CCTV 高尔夫·网球,http://ak.cj022.com:10080/udp/225.1.2.169:5002
 劲爆体育,http://221.7.49.226:50085/tsfile/live/0017_3.m3u8?key=txiptv&playlive=1&authid=0
 汽摩,http://ak.cj022.com:10080/udp/225.1.1.205:5002
 少儿频道,#genre#
-CCTV14 少儿,http://112.123.243.37:50085/tsfile/live/0015_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14 少儿,http://139.227.221.198:85/tsfile/live/0014_1.m3u8?key=txiptv&playlive=0&authid=0
-CCTV14 少儿,http://221.7.49.226:50085/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
-金色学堂,http://ak.cj022.com:10080/udp/225.1.1.236:5002
+CCTV14 少儿,http://183.94.146.79:9901/tsfile/live/0014_1.m3u8?key=txiptv&playlive=1&authid=0
+CCTV14 少儿,http://116.128.243.121:85/tsfile/live/57/1013.m3u8?key=txiptv
+卡酷少儿,http://116.128.243.121:85/tsfile/live/181/1044.m3u8?key=txiptv
 哈哈炫动,http://ak.cj022.com:10080/udp/225.1.1.62:5002
 金鹰卡通,http://221.7.49.226:50085/tsfile/live/0018_7.m3u8?key=txiptv&playlive=1&authid=0
 数字频道,#genre#
@@ -355,8 +356,6 @@ CHC家庭影院,http://ak.cj022.com:10080/udp/225.1.1.213:5002
 新视觉,http://221.7.49.226:50085/tsfile/live/0016_2.m3u8?key=txiptv&playlive=1&authid=0
 港澳台,#genre#
 TVB千禧经典台,http://31.43.191.125:8080/restream/restream/34555
-澳视澳门,https://cdn6.123.rr.kg/163189/asam
-CH5综合,https://cdn6.123.rr.kg/163189/ch5
 CH8综合,https://cdn6.123.rr.kg/163189/ch8
 CHU综合,https://cdn6.123.rr.kg/163189/chu
 CNA,https://live1.mediadesk.al/cnatvlive.m3u8
@@ -545,7 +544,6 @@ NatGeo HD,http://50.7.233.114:8278/Natgeo/playlist.m3u8
 Fashion TV,http://50.7.233.114:8278/fashiontv_twn/playlist.m3u8
 BBC Earth HD,http://50.7.233.114:8278/bbcearth_twn/playlist.m3u8
 CBSN HD,http://50.7.233.114:8278/cbsn_glo/playlist.m3u8
-Fox News,http://50.7.233.114:8278/foxnews_twn/playlist.m3u8
 Al-Jazeera,http://50.7.233.114:8278/aljazeera_twn/playlist.m3u8
 Bloomberg News,http://50.7.233.114:8278/bloomberg_twn/playlist.m3u8
 Channel 5,http://50.7.233.114:8278/Channel5HD/playlist.m3u8
@@ -556,427 +554,11 @@ CNA,http://50.7.233.114:8278/Mewatch_cna/playlist.m3u8
 Kids TV,http://50.7.233.114:8278/KidsTV/playlist.m3u8
 Momo TV,http://50.7.233.114:8278/momo1_twn/playlist.m3u8
 MiaoMi,http://50.7.233.114:8278/MiaoMi/playlist.m3u8
-抖音直播,#genre#
-苏锐（云顶之弈） - 历史第一现千分，顶级教学，包教包会，学会一天直接500分！,http://pull-q5.douyincdn.com/thirdgame/stream-696985654802776894/index.m3u8?expire=1796575593&sign=ecbfb8d5bd18c8afb86b20668ca08c8f&volcSecret=ecbfb8d5bd18c8afb86b20668ca08c8f&volcTime=1796575593&arch_hrchy=h1&major_anchor_level=common&exp_hrchy=h1&t_id=037-202611300046327EB6085960B25A32A9C2-LvpF5M
-小北的小鸟（南北组合） - 最丝滑下路组合，满血控到死！,http://pull-hls-q11.douyincdn.com/thirdgame/stream-696986173219799870_hiquhd5.m3u8?expire=1796575593&sign=db3e6fd5c26e0e4d07fb9e443213a749&exp_hrchy=h2&arch_hrchy=h1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-9qWw2C
-猫猫1v4(雷神狙神) - 海岛狙神、单四教学、场均30杀、睡觉催眠、进来你会发现......,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696986225699455754_hiquhd5/index.m3u8?expire=1796575593&sign=59c5b37dbbd7e1ced79e923d172e8572&volcSecret=59c5b37dbbd7e1ced79e923d172e8572&volcTime=1796575593&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-5qu3Iy
-卡马力 - 来直播间，一起点关注点赞,http://pull-hls-t1.douyincdn.com/thirdgame/stream-408755845925438267_lsuhd5/playlist.m3u8?keeptime=00093a80&wsSecret=a0386f3fa7ac4f074fe29dfb5d78151b&wsTime=6b0c56e9&exp_hrchy=w1&major_anchor_level=common&arch_hrchy=w1&t_id=037-202611300046327EB6085960B25A32A9C2-fRmXUw
-vx30 - PUBG游戏主播,http://pull-t5.douyincdn.com/thirdgame/stream-696986140535685947_hiquhd5/index.m3u8?expire=1796575593&sign=eccd0300d16db384fa2a923a841c4f5a&volcSecret=eccd0300d16db384fa2a923a841c4f5a&volcTime=1796575593&major_anchor_level=common&exp_hrchy=h1&arch_hrchy=h1&t_id=037-202611300046327EB6085960B25A32A9C2-LJFIQp
-怀欺 - 聊聊天,http://pull-t5.douyincdn.com/thirdgame/stream-408755809283212091_hiquhd5/index.m3u8?expire=1796575593&sign=42d080b32e37d730487a606d793df352&volcSecret=42d080b32e37d730487a606d793df352&volcTime=1796575593&arch_hrchy=h1&exp_hrchy=h2&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-EmwvFn
-晓亦（和平精英） - 和平精英新人带粉主播/9000淘汰分多赛季无敌战神/经典运营天花板,http://pull-t3.douyincdn.com/thirdgame/stream-696985895593313083_hiquhd5.m3u8?auth_key=1796573793-0-0-884b43bcd2b13d1c836f93eb0cb6ecc9&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-b7acid
-凌七［国服王昭君教学］ - 目前定榜国一王昭君/法核瞬杀流全方位思路教学/把把顶级中单,http://pull-hls-t1.douyincdn.com/thirdgame/stream-696986215363904315_hiquhd5/playlist.m3u8?keeptime=00093a80&wsSecret=890fdfe41b4fe070b2e6b99cb3fc0df2&wsTime=6b0c56e9&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-jkH8yL
-夜休休 - 控号吃饭,http://pull-hls-l11.douyincdn.com/thirdgame/stream-696986189393036108_hiquhd5.m3u8?expire=1796575593&sign=492f968794f24544ec6f4d28f29ffdc5&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-202611300046327EB6085960B25A32A9C2-KHVE93
-Yy - 7,http://pull-hs-f5.flive.douyincdn.com/game/stream-408755643994866462/index.m3u8?expire=1796575593&sign=87e35d3a01ca29e4700e8172f78527ce&volcSecret=87e35d3a01ca29e4700e8172f78527ce&volcTime=1796575593&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-y1HjqF
-日落光信 - 宇宙超级无敌手法打野射手信,http://pull-hls-q26.douyincdn.com/thirdgame/stream-120525542247105342_hiquhd5.m3u8?expire=6b159169&sign=d8b4bd6bf3156cc305329812375b7003&exp_hrchy=h1&arch_hrchy=h1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-yCUzHn
-王者八哥. - 王者八哥开播了，满星技术主播。,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696986164968293130_hiquhd5/index.m3u8?expire=1796575593&sign=3326d5b2013257fddcefbcbcd1af076b&volcSecret=3326d5b2013257fddcefbcbcd1af076b&volcTime=1796575593&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-cVKRya
-小九（三角洲行动） - 大坝威龙爽吃流，挑战100红，摸红摸卡点位教学，学会每天轻松5000万,http://pull-hls-l11.douyincdn.com/thirdgame/stream-696985787613315916_hiquhd5.m3u8?expire=1796575593&sign=6fbf4f6cf93ccbb6af0bf3f27bd7d73b&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-xDF46K
-温存 - 性格极好的,http://pull-hs-f5.flive.douyincdn.com/game/stream-120524240818537246/index.m3u8?expire=1796575593&sign=dc047a888d7063110cc794c5a6dfa5ad&volcSecret=dc047a888d7063110cc794c5a6dfa5ad&volcTime=1796575593&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-yNnlWP
-CDK亚瑟 - 亚瑟打野天花板~~~,http://pull-hls-l11.douyincdn.com/thirdgame/stream-120525136037151564_hiquhd5.m3u8?expire=1796575593&sign=cb25e310699c0c2376de1cf83c4f0a2f&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-Hzb8F6
-小杰（三角洲行动） - 潮汐监狱/摸红圣手/点位思路/灯牌扶贫/,http://pull-t5.douyincdn.com/thirdgame/stream-120525352602960699/index.m3u8?expire=1796575593&sign=d0e61685285fdceac29212e4eecbbd1e&volcSecret=d0e61685285fdceac29212e4eecbbd1e&volcTime=1796575593&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-202611300046327EB6085960B25A32A9C2-V6efkm
-网吧太子（无畏契约） - 被炸了？点进来！鱼塘执法官，在榜赋能专治炸鱼哥！！,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696986148255302410_hiquhd5/index.m3u8?expire=1796575593&sign=07bb5741cf19cddd9888da69f8502201&volcSecret=07bb5741cf19cddd9888da69f8502201&volcTime=1796575593&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046327EB6085960B25A32A9C2-hjZFAE
-Wxing晚星 （王者万象棋） - 钻石狂潮：100w钻石单子第三天,http://pull-hls-l11.douyincdn.com/thirdgame/stream-408755565676987212_uiquhd5.m3u8?expire=1796575594&sign=80cfa0800451a83834ab612098691c00&arch_hrchy=c1&exp_hrchy=c1&major_anchor_level=common&t_id=037-202611300046332F5324C369A41136E244-MQahZ0
-难眠（无畏契约哄睡） - 极品温青年音凌晨档哄睡挂睡直播间,http://pull-hls-t1.douyincdn.com/thirdgame/stream-408755738886538043/playlist.m3u8?keeptime=00093a80&wsSecret=3def0ca35e47d50e606a082767e08cff&wsTime=6b0c56ea&exp_hrchy=w1&arch_hrchy=w1&major_anchor_level=common&t_id=037-202611300046332F5324C369A41136E244-Lqpi3e
-灰度 - 抖音最具观赏卡莎，操作天花板，看一把提升一个段位,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696986209457799946_hiquhd5/index.m3u8?expire=1796575594&sign=f887f0f4fefb7e3147a2e4fb4b99d448&volcSecret=f887f0f4fefb7e3147a2e4fb4b99d448&volcTime=1796575594&arch_hrchy=w1&major_anchor_level=common&exp_hrchy=w1&t_id=037-202611300046332F5324C369A41136E244-zibev7
-小草神（永劫无间） - 手法迦南劫境单三/带粉/灯牌排队上车/宝石秒上,http://pull-hs-f5.flive.douyincdn.com/thirdgame/stream-696985244029944586_hiquhd5/index.m3u8?expire=1796575594&sign=f34f0e87d14ed63d3f206bfd1b9154af&volcSecret=f34f0e87d14ed63d3f206bfd1b9154af&volcTime=1796575594&arch_hrchy=w1&exp_hrchy=w1&major_anchor_level=common&t_id=037-202611300046332F5324C369A41136E244-vChaZj
-软柿子 - 魔兽世界梦幻大秘境之旅~,http://pull-hls-t11.douyincdn.com/thirdgame/stream-696985981894787899.m3u8?expire=1796575594&sign=064a9315594992bb4a172c90fbaed64c&major_anchor_level=common&arch_hrchy=w1&exp_hrchy=w1&t_id=037-202611300046332F5324C369A41136E244-HPtLzf
-快手直播,#genre#
-一枝花 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/I5rzwwTR1NE_ShowAvcHdL0.flv?txSecret=4159ff5cb304418c1284b16a0a08a69d&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-欣儿 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/eiyS-GUluuc_ShowAvcHdL0.flv?txSecret=771d580df54a039403c12ed4cafe015b&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-如意媛宝 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/_16IlsWaqYM_ShowAvcHdL0.flv?txSecret=95a33733cdba544cad20fbd1df9767cf&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=205730&no_script=1&ss=s23&tfc_buyer=0
-青青好乖 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/0bHwfdN8VoQ_ShowAvcHdL0.flv?txSecret=9c49d0fa999d5b594b21f01f6f25df50&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
-美竹· 志虎 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Ora0yvbYgCQ_ShowAvcHdL0.flv?txSecret=a819f6c2cede76dffa27d9cde66d8302&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-雾姬 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/pwlXFa5fGfk_ShowAvcHdL0.flv?txSecret=946408e47a07f0c259990528320708b1&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=205730&no_script=1&ss=s23&tfc_buyer=0
-啊甜 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/M3bFvhdGQPU_ShowAvcHdL0.flv?txSecret=b033a0674cbbd23562c2aaaea6d1ce65&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-友谊村的故事 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/DMLBae8kYyE_ShowAvcHdL0.flv?txSecret=fdbb14aaf3dd134306b3cb4f27f76d5a&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-桃桃🍑（没有群） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/4BIsm1yvyic_ShowAvcHdL0.flv?txSecret=b96117469ecc84593189880bedbffd97&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-安然-🥦 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/EncezCCwfDg_ShowAvcHdL0.flv?txSecret=8c7f109865d5de052674478896589e08&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=2527&no_script=1&ss=s23&tfc_buyer=0
-大可可 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/wtSebJHxurg_ShowAvcHdL0.flv?txSecret=88873167c0bb0d33634c19388708ad1f&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-可芯& - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/jvwC8AoIkNU_ShowAvcHdL0.flv?txSecret=9929c977700020e2b961a6ee4cd27ecd&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-🦋 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/QZTKIeFJ1ME_ShowAvcHdL0.flv?txSecret=185f52f28849891eb9089f6c4702e1f3&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
-负婆（体力版） - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/zxcVgZn7vZA_ShowAvcHdL0.flv?txSecret=9db17226ceab81cf9bcfad636757a979&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
-笑笑～很甜 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/EA_kzBkcIyQ_ShowAvcHdL0.flv?txSecret=afa1f0341fa3c8dc9df529cd4ae428a2&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-沐沐吖 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/VW1qhRI3nIc_ShowAvcHdL0.flv?txSecret=bb241dd7251ae17dfe06328c188f6b3d&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-富贵 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/6mHsy90G3-Q_ShowAvcHdL0.flv?txSecret=ca08badcb89ed26f8f77a710d22875a1&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-依妹 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/z0JMPNIXEpQ_ShowAvcHdL0.flv?txSecret=f19d79640f871ae7914f50f272313d93&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-🎐𓈒柒柒呀∗˚ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/k0BughNYOts_ShowAvcHdL0.flv?txSecret=601ed32ccd035312a5b153113cd51f07&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=201230&no_script=1&ss=s23&tfc_buyer=0
-大屯屯妞🍎 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/2XFQKj7PmIU_ShowAvcHdL0.flv?txSecret=b69276db0c6d81800a49d143eb47bde6&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-吆妹儿666 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/HAMS56cPQGk_ShowAvcHdL0.flv?txSecret=7cac4ec2bad4fdfbcff75eb871007630&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
-彭小琼Queen💋 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Amu7asE9AIs_ShowAvcHdL0.flv?txSecret=d8c4c4b131d8d0181690529df9ba927a&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=206077&no_script=1&ss=s23&tfc_buyer=0
-万湾姐姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/i7aM2on6XLk_ShowAvcHdL0.flv?txSecret=847ae10386838aa705067d2dd47053b0&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=207211&no_script=1&ss=s23&tfc_buyer=0
-💋汯汯濊濊 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/-kotkAetWe4_ShowAvcHdL0.flv?txSecret=c25c840aa1b4bf1f39e2cfc17dafa898&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-猪猪baby 🐷 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1fUfzFAibD8_ShowAvcHdL0.flv?txSecret=25a818e03fbcda80cf00b24d5c26b0ca&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-小薯条 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/-r_d8P9VW8w_ShowAvcHdL0.flv?txSecret=c1c9a6e198011a2ef6e84f33bf837be2&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-林宣纸 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/XZuRDK66AMA_ShowAvcHdL0.flv?txSecret=bcd7bf0d1b1bd411f3e45775a1e6060c&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-冬妮呐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/jLA1UrlK01M_ShowAvcHdL0.flv?txSecret=c28d68aec71cdc6d1de7a0075b050e84&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-甘肃¥霞姐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ijNYtGB3BOc_ShowAvcHdL0.flv?txSecret=957028387382399dfd0aa2c6a020ae7d&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
-小阿亭~ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/ldt68Q6hIac_ShowAvcHdL0.flv?txSecret=c870b982f8ec9d006a279cfa738388c4&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=201165&no_script=1&ss=s23&tfc_buyer=0
-嗯！沐沐 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/eXM1IfJ4ido_ShowAvcHdL0.flv?txSecret=e7ee26f245bacc3a079e8724372ad523&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-是南南 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/22CBsQ9POWI_ShowAvcHdL0.flv?txSecret=17a29116db6551a7736aed5a72e7c3a8&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=204180&no_script=1&ss=s23&tfc_buyer=0
-阿煊 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/rG7EI4aNhsg_ShowAvcHdL0.flv?txSecret=6804ba1d14d2ed6e36729370fe7d8e60&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
-小萍在这👀 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/WvwbNvxyfPI_ShowAvcHdL0.flv?txSecret=41d0751360cabb949da645e770a2351c&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-思雨 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/aOYLCzaZmyE_ShowAvcHdL0.flv?txSecret=8e97a8068bd540bd600b4b0821a6054a&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=206577&no_script=1&ss=s23&tfc_buyer=0
-33呀～ - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/1BiG-pYT0Q0_ShowAvcHdL0.flv?txSecret=6ce273f0b82a1150bc40ed6daabe3c4c&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=2012&no_script=1&ss=s23&tfc_buyer=0
-桔宝 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/G5KrCriD3xo_ShowAvcHdL0.flv?txSecret=1718443318324409f117360c8994b03a&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-阿哩山的姑娘1 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/6LO9W88rwlo_ShowAvcHdL0.flv?txSecret=52f8ddb3c24a9dfb4ca3cc21067350d8&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=207615&no_script=1&ss=s23&tfc_buyer=0
-辅~导~员 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/3oz0MckquTo_ShowAvcHdL0.flv?txSecret=7ceadf316c118ebaa79101a48209a580&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=2959&no_script=1&ss=s23&tfc_buyer=0
-柔情～媚娘 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/Yd_9NwDLH1k_ShowAvcHdL0.flv?txSecret=c4e9afbbffd9c5d0f0528ede33ed03d2&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-A💕盼hope for - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/XK92LaM1GUE_ShowAvcHdL0.flv?txSecret=7135d619260c1afe3d435627799daf4d&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205599&no_script=1&ss=s23&tfc_buyer=0
-晴儿💖 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/yoI97sXjUXc_ShowAvcHdL0.flv?txSecret=bef973bdf0b1e958018d48c614ae7932&txTime=6b0da86b&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=205251&no_script=1&ss=s23&tfc_buyer=0
-小音律 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/BGvodZDPA1k_ShowAvcHdL0.flv?txSecret=b249a5c44378d05772481e16ed41af3d&txTime=6b0da86c&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=watchmen&sidc=205816&no_script=1&ss=s23&tfc_buyer=0
-小火龙 - 快手直播,https://tx-origin.pull.yximgs.com/gifshow/0dn1TJFlRyM_ShowAvcHdL0.flv?txSecret=c4dd32de8659617c41bde98c409aed52&txTime=6b0da86c&stat=dFMMEjfuC%2B96h4fIozEKVE51yTf0qPN6Zv6YQYwmFkSQgOyd1Hq08SD53BcPjXVi&tsc=origin&oidc=edgeWm&sidc=203562&no_script=1&ss=s23&tfc_buyer=0
-虎牙直播,#genre#
-杨齐家丶 - 虎牙直播,https://baheyi.pages.dev/huya/60066
-小小小酷哥-组织 - 虎牙直播,https://baheyi.pages.dev/huya/1995
-陈子豪 - 虎牙直播,https://baheyi.pages.dev/huya/199300
-小飒电竞丶董小飒 - 虎牙直播,https://baheyi.pages.dev/huya/13579
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:156843", 小酒窝翁馨 - 虎牙直播,https://baheyi.pages.dev/huya/156843
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:24275469", Cute-头号可爱 - 虎牙直播,https://baheyi.pages.dev/huya/24275469
-朝朝-798 - 虎牙直播,https://baheyi.pages.dev/huya/55798
-Letme严君泽 - 虎牙直播,https://baheyi.pages.dev/huya/518518
-狂鸟丶单身狗-90327 - 虎牙直播,https://baheyi.pages.dev/huya/482
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:115959", AG绝迹 - 虎牙直播,https://baheyi.pages.dev/huya/115959
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:152843", 书香、小柠吖【亚妹】 - 虎牙直播,https://baheyi.pages.dev/huya/152843
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:6952", 盛世-仙女湖 - 虎牙直播,https://baheyi.pages.dev/huya/6952
-壮壮-798 - 虎牙直播,https://baheyi.pages.dev/huya/66798
-北枫CC - 虎牙直播,https://baheyi.pages.dev/huya/572329
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31421", 慎独 - 虎牙直播,https://baheyi.pages.dev/huya/31421
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660006", 和平精英官方赛事 - 2026PEL夏季赛常规赛第四周周决赛,https://baheyi.pages.dev/huya/660006
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:597350", 林一宁、【努力鸭】 - 虎牙直播,https://baheyi.pages.dev/huya/597350
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:168212", 星晴-全是美女 - 虎牙直播,https://baheyi.pages.dev/huya/168212
-一诺台球解说 - 虎牙直播,https://baheyi.pages.dev/huya/10147
-baicaiovo - 虎牙直播,https://baheyi.pages.dev/huya/691406
-集梦张开朗【233】 - 虎牙直播,https://baheyi.pages.dev/huya/233
-Karsamzing苏弟 - 虎牙直播,https://baheyi.pages.dev/huya/116864
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:310112", Sdn - 虎牙直播,https://baheyi.pages.dev/huya/310112
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159365", 猫小猫【新人板】 - 虎牙直播,https://baheyi.pages.dev/huya/159365
-大锤酱798 - 虎牙直播,https://baheyi.pages.dev/huya/57798
-蜜小涛-【国一诸葛】 - 虎牙直播,https://baheyi.pages.dev/huya/31400581
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:181469", 张嘉文 - 虎牙直播,https://baheyi.pages.dev/huya/181469
-炉石春哥 - 虎牙直播,https://baheyi.pages.dev/huya/312410
-肥肥陈不肥 - 虎牙直播,https://baheyi.pages.dev/huya/713259
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52647", Dae-感觉至上 - 虎牙直播,https://baheyi.pages.dev/huya/52647
-划线百嘉 - 虎牙直播,https://baheyi.pages.dev/huya/32588
-老实人sask - 虎牙直播,https://baheyi.pages.dev/huya/579236
-OerOer - 虎牙直播,https://baheyi.pages.dev/huya/589600
-4AMCRAZY112代 - 虎牙直播,https://baheyi.pages.dev/huya/7911112
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660527", 不命苦的白熊 - 虎牙直播,https://baheyi.pages.dev/huya/660527
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:154928", HR-小奶盖 - 虎牙直播,https://baheyi.pages.dev/huya/154928
-女子世界冠军石春侠 - 虎牙直播,https://baheyi.pages.dev/huya/564185
-雪芙-798 - 虎牙直播,https://baheyi.pages.dev/huya/521798
-瓦莉拉 - 虎牙直播,https://baheyi.pages.dev/huya/100270
-ALpb马平 - 虎牙直播,https://baheyi.pages.dev/huya/668
-唐轩宇- - 虎牙直播,https://baheyi.pages.dev/huya/610829
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:158965", JS-金金【幸运星】 - 虎牙直播,https://baheyi.pages.dev/huya/158965
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880214", 虎牙斯诺克 - 【21点丁俊晖】张安达6-0横扫晋级      2026斯诺克英锦赛资格赛,https://baheyi.pages.dev/huya/880214
-李文卓-798 - 虎牙直播,https://baheyi.pages.dev/huya/927988
-盛世-十四剑姬 - 虎牙直播,https://baheyi.pages.dev/huya/12214
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31413020", AK北慕-国一露娜 - 虎牙直播,https://baheyi.pages.dev/huya/31413020
-凯文king - 虎牙直播,https://baheyi.pages.dev/huya/30279668
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:157687", 星梦-嘟灵儿【招财灵】 - 虎牙直播,https://baheyi.pages.dev/huya/157687
-乐一解说 - 虎牙直播,https://baheyi.pages.dev/huya/29385237
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:125764", 烟雨、李多多sweetie - 虎牙直播,https://baheyi.pages.dev/huya/125764
-云翔丶一曲【蓝莓帅】 - 虎牙直播,https://baheyi.pages.dev/huya/127489
-迪西嘎 - 虎牙直播,https://baheyi.pages.dev/huya/31445813
-小鱼儿-798 - 虎牙直播,https://baheyi.pages.dev/huya/31310428
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31417651", HZ-悦希 - 虎牙直播,https://baheyi.pages.dev/huya/31417651
-星牌-金腿台球 - 虎牙直播,https://baheyi.pages.dev/huya/147153
-憨憨是只猫呢 - 虎牙直播,https://baheyi.pages.dev/huya/159327
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31417012", 小爱ailll - 虎牙直播,https://baheyi.pages.dev/huya/31417012
-狂鸟丶小宇热游-90098 - 虎牙直播,https://baheyi.pages.dev/huya/10098
-集美黄大条【ZKL】 - 虎牙直播,https://baheyi.pages.dev/huya/67233
-波哥【斯诺克解说】 - 虎牙直播,https://baheyi.pages.dev/huya/31189591
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31383751", Ak-宗师【国1镜】 - 虎牙直播,https://baheyi.pages.dev/huya/31383751
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:124952", 小豪死歌 - 虎牙直播,https://baheyi.pages.dev/huya/124952
-老中医 - 虎牙直播,https://baheyi.pages.dev/huya/599934
-小唐【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/19950
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159379", 鲤娱-糯米 - 虎牙直播,https://baheyi.pages.dev/huya/159379
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31409019", 白瑞【国服猴子】 - 虎牙直播,https://baheyi.pages.dev/huya/31409019
-QG-小六六 - 虎牙直播,https://baheyi.pages.dev/huya/159319
-温柔惠oO - 虎牙直播,https://baheyi.pages.dev/huya/530708
-集梦小羊驼【18】 - 虎牙直播,https://baheyi.pages.dev/huya/159135
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:138593", Ck-奶酥 - 虎牙直播,https://baheyi.pages.dev/huya/138593
-老范说台球-斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/154825
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31361662", 梦境-阿遇【国一玄策】 - 虎牙直播,https://baheyi.pages.dev/huya/31361662
-阿驴ob - 虎牙直播,https://baheyi.pages.dev/huya/713643
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:152792", 三角洲行动赛事官方 - 【预告】2026三角洲行动烽火世界杯 积分赛&突围,https://baheyi.pages.dev/huya/152792
-大大大王【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/521995
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159185", 允夏要吃饱饱吖、 - 虎牙直播,https://baheyi.pages.dev/huya/159185
-阿狸台球 - 虎牙直播,https://baheyi.pages.dev/huya/153792
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:159125", Up-桃花【国1云缨影】 - 虎牙直播,https://baheyi.pages.dev/huya/159125
-菊花ADC - 虎牙直播,https://baheyi.pages.dev/huya/886673
-集美丢丢【ZKL】 - 虎牙直播,https://baheyi.pages.dev/huya/125487
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:154698", 鲤娱-静谊 - 虎牙直播,https://baheyi.pages.dev/huya/154698
-RDZ-Jiale嘉乐 - 虎牙直播,https://baheyi.pages.dev/huya/459804
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880221", 虎牙羽毛球 - 黄宇恒/温妮VS卡纳普拉姆/雷希卡  2026年赛德莫迪羽毛球国际赛,https://baheyi.pages.dev/huya/880221
-魔创-雅一儿【许仙】 - 虎牙直播,https://baheyi.pages.dev/huya/52033
-解说元宝  - 虎牙直播,https://baheyi.pages.dev/huya/138297
-武林萌主唐小姐 - 大家好 我曾小咸又回来啦,https://baheyi.pages.dev/huya/11336726
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:10121", 乐佰-小白包包【京】 - 虎牙直播,https://baheyi.pages.dev/huya/10121
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:531309", MT丶季多鱼 - 虎牙直播,https://baheyi.pages.dev/huya/531309
-玖笙-三千666 - 虎牙直播,https://baheyi.pages.dev/huya/31393668
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:880625", 虎牙斯诺克副舞台 - 【21点袁思俊】斯佳辉3-6遗憾淘汰   2026斯诺克英锦赛资格赛,https://baheyi.pages.dev/huya/880625
-尾巴【1995】 - 虎牙直播,https://baheyi.pages.dev/huya/520297
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:660000", 虎牙英雄联盟赛事 - 【预告】29日4点 S16瑞士轮第五日,https://baheyi.pages.dev/huya/660000
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:145378", 万象-舒舒【666】 - 虎牙直播,https://baheyi.pages.dev/huya/145378
-胡说老王 - 最后一张门票 MDY vs EP,https://baheyi.pages.dev/huya/31395894
-念一斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/30697337
-朱朱798 - 虎牙直播,https://baheyi.pages.dev/huya/31374044
-高能-宠粉狂魔教练 - 虎牙直播,https://baheyi.pages.dev/huya/746154
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:145362", Ck-晚心 - 虎牙直播,https://baheyi.pages.dev/huya/145362
-魅力第二-少年哥 - 虎牙直播,https://baheyi.pages.dev/huya/274131
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:31413120", Ak故氏-全国服射手 - 虎牙直播,https://baheyi.pages.dev/huya/31413120
-划线王-马惠明斯诺克 - 虎牙直播,https://baheyi.pages.dev/huya/153793
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:573149", 夜刀神ovo - 虎牙直播,https://baheyi.pages.dev/huya/573149
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:712629", AH丶兰笙笙 - 虎牙直播,https://baheyi.pages.dev/huya/712629
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:621382", 肥肥球 - 虎牙直播,https://baheyi.pages.dev/huya/621382
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:23143122", 小k【国一老虎】 - 虎牙直播,https://baheyi.pages.dev/huya/23143122
-郭燃台球 - 虎牙直播,https://baheyi.pages.dev/huya/31107095
-集美小喵【ZKL】 - 虎牙直播,https://baheyi.pages.dev/huya/156324
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:127823", AH丶雷三千 - 虎牙直播,https://baheyi.pages.dev/huya/127823
-疯奶丶大硕 - 虎牙直播,https://baheyi.pages.dev/huya/100011
-恩宝宝ovo - 虎牙直播,https://baheyi.pages.dev/huya/401252
-程安晴 - 虎牙直播,https://baheyi.pages.dev/huya/159371
-小空气【401】 - 虎牙直播,https://baheyi.pages.dev/huya/158649
-虎牙斯诺克1号桌 - 2026斯诺克英锦赛-1号桌,https://baheyi.pages.dev/huya/20072620
-webp" group-title="虎牙直播",webp" group-title="虎牙直播" tvg-id="huya:52048", 盛世-草莓西八酱 - 虎牙直播,https://baheyi.pages.dev/huya/52048
-盛世-狂浪 - 虎牙直播,https://baheyi.pages.dev/huya/423876
-WE957 - 虎牙直播,https://baheyi.pages.dev/huya/890001
-斗鱼直播,#genre#
-午夜抹抹茶 - 【茶超】足球训练营-30日1.5倍开启,https://baheyi.pages.dev/douyu/80432
-QuQu非常规大师 - 当护子， 1元粉丝牌,https://baheyi.pages.dev/douyu/178432
-MrGemini - Gemini：陪伴型主播！！,https://baheyi.pages.dev/douyu/36252
-Minana呀 - 宝宝 晚上好呀～ 22619,https://baheyi.pages.dev/douyu/5551871
-757户外 - 《荒野神存5》  拆快递生存~,https://baheyi.pages.dev/douyu/757122
-金咕咕金咕咕doinb - 快乐直播 !!!!!!!!!!!!!!!,https://baheyi.pages.dev/douyu/252140
-DL丶拖米 - 马场寻桂之旅～,https://baheyi.pages.dev/douyu/793400
-白鲨AyoM - CFS世界赛白鲨加油！,https://baheyi.pages.dev/douyu/12821
-成都55张 - 恭喜鬼鬼第一恭喜旻哥星耀至尊,https://baheyi.pages.dev/douyu/4386404
-国民大舅哥 - 【day4】224团播 s11赛季,https://baheyi.pages.dev/douyu/182102
-斗鱼吃鸡赛事 - 【叮当杯】总决赛重播,https://baheyi.pages.dev/douyu/100
-pigff - PUBG爆破模式12月2日即将上线,https://baheyi.pages.dev/douyu/24422
-若若跑的贼快 - 小丑雪国热卖中！,https://baheyi.pages.dev/douyu/9263298
-徐不快乐 - 祝你天天开心7300160,https://baheyi.pages.dev/douyu/7300160
-是小西瓜ya - 【非常757女团】荒野神存5 Day6～,https://baheyi.pages.dev/douyu/11552997
-和平精英官方赛事 - 重播|和平精英全球总决赛绿组Day1,https://baheyi.pages.dev/douyu/999
-地下城与勇士手游官方 - DNFU嘉年华直播盛典，玩点新动作！,https://baheyi.pages.dev/douyu/8727119
-艺瑟妃 - 170小空姐在线应聘,https://baheyi.pages.dev/douyu/6999879
-小哈尼yo - s11的区我来了,https://baheyi.pages.dev/douyu/11328146
-名流兄弟【南波家族】 - 美测8王者集训,https://baheyi.pages.dev/douyu/98697
-邦Sa - 挑战吃10鸡！鸡王之王就是我！,https://baheyi.pages.dev/douyu/5720533
-鹿小鸣l - 冬天到了 该上分了！ 10040721,https://baheyi.pages.dev/douyu/10040721
-迟晚舟 - 我要在你腿上写个惨字,https://baheyi.pages.dev/douyu/8886635
-豌豆仙仙儿 - 十二点半来,https://baheyi.pages.dev/douyu/12282113
-洞主丨歌神洞庭湖 - 欢乐时光已经开始了！,https://baheyi.pages.dev/douyu/138243
-孙悟空丨兰林汉 - 兰林汉：来啦！双倍亲密度！！！,https://baheyi.pages.dev/douyu/475252
-潇潇【南波家族】 - 《潇潇客栈》恭喜我们6连冠！,https://baheyi.pages.dev/douyu/9495657
-小阿青Angel - 河南唱歌 正在演唱中。。。。。,https://baheyi.pages.dev/douyu/9693493
-朴雨彬 - 小事化面包 大事化蛋糕 7930707,https://baheyi.pages.dev/douyu/7930707
-啦啦啦不是狗狗狗 - 大师赛：7点小啦vs古尔丹！,https://baheyi.pages.dev/douyu/633019
-南波儿大魔王丶 - 加时挑战：不打完不下播！,https://baheyi.pages.dev/douyu/5526219
-冷少icon - 沉浸式dota备战宝可梦！,https://baheyi.pages.dev/douyu/8682569
-JT丶浩克大魔王 - 梦想小院日常,https://baheyi.pages.dev/douyu/4489985
-宁波小骚骚0oO - 祝大家11月开心快乐,https://baheyi.pages.dev/douyu/796449
-丶丸儿 - 雄鹰归来~~~,https://baheyi.pages.dev/douyu/4254408
-轰轰仔 - 轰轰：今晚非常csgo决赛！晚点来！,https://baheyi.pages.dev/douyu/6925114
-VG丶762 - 马场云南行,https://baheyi.pages.dev/douyu/2492146
-奇点一可口可乐 - 斗鱼大事件！,https://baheyi.pages.dev/douyu/8799916
-椰汁糕冬瓜强 - 鱼姚妹jor季前赛,https://baheyi.pages.dev/douyu/63136
-阿涛皎月Carry - 美测八王局米局 今天大丰收！,https://baheyi.pages.dev/douyu/6560603
-靓旭 - 又烂尾了！！！,https://baheyi.pages.dev/douyu/1165924
-ANJONI小玖 - 恭喜鬼鬼拿下123靓号,https://baheyi.pages.dev/douyu/6266000
-周笙zs - 恭喜小旻星哥荣升星耀,https://baheyi.pages.dev/douyu/771592
-梨落秋溪 - 美测练练新阵容,https://baheyi.pages.dev/douyu/594019
-疯奶丶大硕 - 大锤八十小锤秒,https://baheyi.pages.dev/douyu/5324055
-尤优Baby - 哎呀 我要晕倒在哥哥怀里了~,https://baheyi.pages.dev/douyu/1769784
-Present欣 - 想赚点房租电费1,https://baheyi.pages.dev/douyu/6524108
-喜欢水水【南波家族】 - 吃鸡和砍加时！,https://baheyi.pages.dev/douyu/7003279
-阿福Afuuu - 【双倍】 Maybe not today,https://baheyi.pages.dev/douyu/1967734
-墨衣moyi - 月末牛马上线了,https://baheyi.pages.dev/douyu/8834570
-主播大飞纪实 - 斯里兰卡纪实日行一善,https://baheyi.pages.dev/douyu/11799200
-雅典娜是Athena丷 - 11 10生日啦！！,https://baheyi.pages.dev/douyu/4037229
-子丘【南波家族】 - 和男神哥水水阿琪吃鸡加时！,https://baheyi.pages.dev/douyu/558004
-叫我老陈就好了 - 来这里开心就好！！！ 74960,https://baheyi.pages.dev/douyu/74960
-Zhou陈尧 - 88660~,https://baheyi.pages.dev/douyu/88660
-电动2只errr - 想你了想你了,https://baheyi.pages.dev/douyu/4448140
-小美佳呀 - 大王你今天想我了吗,https://baheyi.pages.dev/douyu/10106809
-虔诚LL - 马场桂林的故事,https://baheyi.pages.dev/douyu/3666
-王者荣耀官方赛事 - 重播 KNC洲际争霸赛,https://baheyi.pages.dev/douyu/1863767
-甄知棒 - 赏金水友赛，有才你就来,https://baheyi.pages.dev/douyu/3014399
-二呆啾 - 或许你需要我,https://baheyi.pages.dev/douyu/5092355
-刘喵喵喵丶 - 恭喜鬼姐喜提123靓号恭喜旻哥荣升星耀,https://baheyi.pages.dev/douyu/2165978
-南枫阿i - 来这里起飞就好了,https://baheyi.pages.dev/douyu/3436094
-陈浩南丶ABS - 传奇威龙王！,https://baheyi.pages.dev/douyu/9122413
-李李超欧 - 【CSTG】茶超训练营,https://baheyi.pages.dev/douyu/12485490
-涂涂吃饱了 - 甜过初恋哇～,https://baheyi.pages.dev/douyu/10952213
-考拉-24K音乐盒子 - 【极品点唱】第一首免费！,https://baheyi.pages.dev/douyu/10952867
-异灵术老师 - 二台露娜拉先狂野再战旗,https://baheyi.pages.dev/douyu/93589
-刘嘉俊Sylar1 - 谢谢你们来！762484,https://baheyi.pages.dev/douyu/762484
-scboy - 功夫杯年终总决赛,https://baheyi.pages.dev/douyu/3484
-贝拉小姐姐 - 希望你能有好睡眠～,https://baheyi.pages.dev/douyu/3276456
-OO大雨海棠OO - 黄金双倍！把爱留在6350620！,https://baheyi.pages.dev/douyu/6350620
-三角洲行动赛事 - 【重播】恭喜RSG夺得烽火世界杯冠军！,https://baheyi.pages.dev/douyu/12510244
-穿越火线运营团队 - 预告|CFS世界赛 VIT vs KZ,https://baheyi.pages.dev/douyu/605964
-小白鸽WhiteDove - 崔崔：钻粉宠粉日！超多福利！2.5倍亲密,https://baheyi.pages.dev/douyu/228989
-林芊又 - 会呼吸的冷感美铝❤,https://baheyi.pages.dev/douyu/5012670
-小懒猫大王 - 猪猪生日快乐！,https://baheyi.pages.dev/douyu/12881935
-佛山DRG花缘 - 浅播一会会 12468117,https://baheyi.pages.dev/douyu/12468117
-兔子璐璐 - 麻辣辣辣辣 7571257,https://baheyi.pages.dev/douyu/7571257
-王拉奇 - 【小奶团】GTA我来辣!!,https://baheyi.pages.dev/douyu/11144156
-绝美蛋蛋丶 - 蛋蛋的就会顺顺的,https://baheyi.pages.dev/douyu/6969000
-叶子户外 - 恭喜空客哥荣升王者至尊！！！,https://baheyi.pages.dev/douyu/244548
-特特zzz - 桂林山水甲天下 8813116,https://baheyi.pages.dev/douyu/8813116
-Tyloo骄阳 - 马场桂林团播！Day5,https://baheyi.pages.dev/douyu/6049122
-婵崽ovo - 祝你天天开心 12901978,https://baheyi.pages.dev/douyu/12901978
-神牛教丶教主 - 咬人鹅队上单牛教主,https://baheyi.pages.dev/douyu/432697
-bulaQoQ - CSGO添彩糕手少女,https://baheyi.pages.dev/douyu/10674166
-Weirdo桃花岛主 - 30-6在苏州打全国大赛，不定时播,https://baheyi.pages.dev/douyu/11637620
-爱约一青花瓷 - 进入领取肤白貌美女友,https://baheyi.pages.dev/douyu/171
-橘子miya - 至善至美天秤座,https://baheyi.pages.dev/douyu/5852816
-CSGO馒头 - 聊聊天打打游戏 6959154,https://baheyi.pages.dev/douyu/6959154
-幼崽Sama【南波家族】 - 10天没打游戏的瓦学长 忍不了了！,https://baheyi.pages.dev/douyu/12863136
-24k纯小鹿 - 【非常757】荒野求生!双倍铁皮冲冲冲！,https://baheyi.pages.dev/douyu/12906933
-诗晚泊 - 比昨天更想你 12688787,https://baheyi.pages.dev/douyu/12688787
-北港ovo - 晚上好！！ 10267847,https://baheyi.pages.dev/douyu/10267847
-恰饭丶DZZ - 最后半月的s18,https://baheyi.pages.dev/douyu/309763
-lqscrisp - 天才决斗降临,https://baheyi.pages.dev/douyu/2739447
-易惜文O - 小事化面包 大事化蛋糕,https://baheyi.pages.dev/douyu/11518380
-糖心儿er - 给你我所有的爱,https://baheyi.pages.dev/douyu/12507522
-丨ABang阿帮丨 - 今晚SWC格斗大赛决赛实况全程陪聊~,https://baheyi.pages.dev/douyu/11437
-小铭XiaoMing阿 - 【小铭】龙游,https://baheyi.pages.dev/douyu/2140364
-MQ丶蜘蛛馍 - 蜘蛛馍：野区教学每晚12点直播 不见不散,https://baheyi.pages.dev/douyu/226037
-Q覃小七 - 新疆唱歌小姐姐 77177,https://baheyi.pages.dev/douyu/5964044
-青凝9 - 有没有心软の神/？？/,https://baheyi.pages.dev/douyu/6842534
-狼人杀洛阳 - 【直播】魔兽无限牧师,https://baheyi.pages.dev/douyu/535321
-迷人的大魔猪 - 感谢阿玛给我的一切 阿玛睡个好觉,https://baheyi.pages.dev/douyu/4365727
-小乐碎片 - 钻石双倍嘻嘻哈哈,https://baheyi.pages.dev/douyu/9680646
-【奇点】杰尼 - 祝大家天天开心 77799,https://baheyi.pages.dev/douyu/12830327
-白晶晶Yik - 白晶晶开播了没人说？白银双倍~,https://baheyi.pages.dev/douyu/12278965
-欧根er - 20:00水友赛决赛!同分共享带粉冲分,https://baheyi.pages.dev/douyu/5140547
-帽子戏法Chess - 夺命象棋飞刀王，刁钻绝情手段,https://baheyi.pages.dev/douyu/4487219
-白妖妖呢 - 想课后辅导的猛男，进！！！,https://baheyi.pages.dev/douyu/12697183
-卡司一星梦阁1 - 愿好运如春风常驻，轻抚岁月，温柔你每段路,https://baheyi.pages.dev/douyu/10799022
-于子怡yoyo - 【yzy】sova人柱力,https://baheyi.pages.dev/douyu/8448756
-仙凡哥哥丶 - 最后的S18~国服排位~直播中,https://baheyi.pages.dev/douyu/787579
-可可昕ohh - 雪国木乃伊小丑积分教学,https://baheyi.pages.dev/douyu/9252212
-琬安w - 谁把我的美好时光当海苔吃了,https://baheyi.pages.dev/douyu/12154158
-苹果果kk - 山西 02 172 infp射手,https://baheyi.pages.dev/douyu/12354664
-酷狗直播,#genre#
-冰冰VS - 冰冰VS,https://baheyi.pages.dev/kugou/1638191
-小初CHU - 小初CHU,https://baheyi.pages.dev/kugou/5192416
-娜娜11月30周年 - 娜娜11月30周年,https://baheyi.pages.dev/kugou/3457425
-幼幼幼一 - 幼幼幼一,https://baheyi.pages.dev/kugou/51203267
-幸运久儿92 - 幸运久儿92,https://baheyi.pages.dev/kugou/1026948
-小小兔唔Owo - 小小兔唔Owo,https://baheyi.pages.dev/kugou/51084372
-纯欲欣宝 - 纯欲欣宝,https://baheyi.pages.dev/kugou/50641385
-吴小鱼w - 吴小鱼w,https://baheyi.pages.dev/kugou/2762086
-美羊羊kk - 美羊羊kk,https://baheyi.pages.dev/kugou/51087636
-井瑶儿hm - 井瑶儿hm,https://baheyi.pages.dev/kugou/5239589
-苏微微 - 苏微微,https://baheyi.pages.dev/kugou/4268259
-粱大小姐l - 粱大小姐l,https://baheyi.pages.dev/kugou/51095016
-金老板owo - 金老板owo,https://baheyi.pages.dev/kugou/50547434
-桃子酱 - 桃子酱,https://baheyi.pages.dev/kugou/2714505
-在下曲曲是也 - 在下曲曲是也,https://baheyi.pages.dev/kugou/50624948
-葫芦娃oo - 葫芦娃oo,https://baheyi.pages.dev/kugou/51095826
-瑶一瑶 - 瑶一瑶,https://baheyi.pages.dev/kugou/1593658
-李允希i - 李允希i,https://baheyi.pages.dev/kugou/4765605
-兔子软绵绵 - 兔子软绵绵,https://baheyi.pages.dev/kugou/5793836
-小晚呀w - 小晚呀w,https://baheyi.pages.dev/kugou/3810415
-仙剑6恩佐zoe - 仙剑6恩佐zoe,https://baheyi.pages.dev/kugou/50837241
-锦鲤歌者萬辰熙 - 锦鲤歌者萬辰熙,https://baheyi.pages.dev/kugou/2454619
-新人一小慧慧 - 新人一小慧慧,https://baheyi.pages.dev/kugou/51204358
-Me知恩 - Me知恩,https://baheyi.pages.dev/kugou/4230257
-迪迪kk - 迪迪kk,https://baheyi.pages.dev/kugou/51092136
-kk小雨kk - kk小雨kk,https://baheyi.pages.dev/kugou/51082386
-a阿雾 - a阿雾,https://baheyi.pages.dev/kugou/1307101
-伊澤ya - 伊澤ya,https://baheyi.pages.dev/kugou/51097583
-欣小琳 - 欣小琳,https://baheyi.pages.dev/kugou/1405079
-御慕纯 - 御慕纯,https://baheyi.pages.dev/kugou/6732079
-小鱼宝a - 小鱼宝a,https://baheyi.pages.dev/kugou/50678562
-思婷爱你 - 思婷爱你,https://baheyi.pages.dev/kugou/51202340
-臭屁泥 - 臭屁泥,https://baheyi.pages.dev/kugou/1525789
-星联汇i小晶软糖 - 星联汇i小晶软糖,https://baheyi.pages.dev/kugou/50908180
-李夜熙 - 李夜熙,https://baheyi.pages.dev/kugou/3060401
-Hot妙舞清 - Hot妙舞清,https://baheyi.pages.dev/kugou/1528185
-茶雾吖25号满月 - 茶雾吖25号满月,https://baheyi.pages.dev/kugou/51096423
-ZF一一仙仙 - ZF一一仙仙,https://baheyi.pages.dev/kugou/3127539
-蓝兰澜 - 蓝兰澜,https://baheyi.pages.dev/kugou/1043505
-小灰灰 - 小灰灰,https://baheyi.pages.dev/kugou/1528949
-J万念 - J万念,https://baheyi.pages.dev/kugou/51089828
-星联汇奶糕 - 星联汇奶糕,https://baheyi.pages.dev/kugou/51096035
-广东晴念念 - 广东晴念念,https://baheyi.pages.dev/kugou/1312839
-秋晴CC - 秋晴CC,https://baheyi.pages.dev/kugou/5613842
-DF桃心 - DF桃心,https://baheyi.pages.dev/kugou/51029657
-玥猫子 - 玥猫子,https://baheyi.pages.dev/kugou/5439731
-苏菲亚y - 苏菲亚y,https://baheyi.pages.dev/kugou/51203601
-柠檬主要看气质 - 柠檬主要看气质,https://baheyi.pages.dev/kugou/1041742
-小葵稳稳 - 小葵稳稳,https://baheyi.pages.dev/kugou/51097585
-来疯直播,#genre#
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9417822", 池鱼呀 - 池鱼呀,https://baheyi.pages.dev/laifeng/9417822
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:9416810", 葵儿 - 葵儿 - ~做你亲手养大的玫瑰~,https://baheyi.pages.dev/laifeng/9416810
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:727539", 冰心♥ - 冰心♥ - 别划了  就留在这里吧,https://baheyi.pages.dev/laifeng/727539
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8166650", 小酒✨微胖 - 小酒✨微胖 - 你知道我在等你么！！！！,https://baheyi.pages.dev/laifeng/8166650
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:8144826", 草莓莓莓~ - 草莓莓莓~ - 吃饭聊聊天哇,https://baheyi.pages.dev/laifeng/8144826
-png" group-title="来疯直播",png" group-title="来疯直播" tvg-id="laifeng:618721", 大蛋贺脾气哥升 - 大蛋贺脾气哥升 - 负债十万咋的都得干啊,https://baheyi.pages.dev/laifeng/618721
-m_fill,h_600,w_600/format,png" group-title="来疯直播",m_fill,h_600,w_600/format,png" group-title="来疯直播" tvg-id="laifeng:92919", 尤米 - 尤米,https://baheyi.pages.dev/laifeng/92919
-YY直播,#genre#
-兮妍 - 进来体验心动,http://nas.jqcykj.com:88/yy?id=22490906
-钦晨初夏 - 钦晨初夏,http://nas.jqcykj.com:88/yy?id=44792132
-Yx小嫣然 - 燃舞蹈小嫣然,http://nas.jqcykj.com:88/yy?id=57497997
-Hz小辣椒 - Hz小辣椒,http://nas.jqcykj.com:88/yy?id=35208225
-舞王妃 - 没大哥放心看,http://nas.jqcykj.com:88/yy?id=1383543185
-沐央央 - 172/99肤白貌美,http://nas.jqcykj.com:88/yy?id=1353852378
-睿廷舞喵 - 魅惑迷人舞喵小妍,http://nas.jqcykj.com:88/yy?id=75326027
-晨一落落 好运降临 - 气质御姐极致女人味,http://nas.jqcykj.com:88/yy?id=79500821
-天晓嫚嫚 - 气质佳人嫚児~,http://nas.jqcykj.com:88/yy?id=1354871831
-1860小胖碗 - 会点高难度动作~,http://nas.jqcykj.com:88/yy?id=1382700801
-禾星卿卿 - 给你极致温柔,http://nas.jqcykj.com:88/yy?id=39026814
-星璨图图 - 辽宁第一深情,http://nas.jqcykj.com:88/yy?id=1454638443
-亿风文化传媒✨3️⃣组 - 新的一天,http://nas.jqcykj.com:88/yy?id=1414770110
-燃舞蹈米鹿 - 刚生完回来跳舞,http://nas.jqcykj.com:88/yy?id=1351841360
-苏州施施 - 燃舞蹈大蜜,http://nas.jqcykj.com:88/yy?id=64316154
-燃舞蹈萱萱 - 成都性感热舞来袭,http://nas.jqcykj.com:88/yy?id=25868199
-晨一yes - 嘿？一起跳舞吧,http://nas.jqcykj.com:88/yy?id=1353107778
-珊瑚 - 所见即所得,http://nas.jqcykj.com:88/yy?id=1349695640
-李萝莉 - 李萝莉,http://nas.jqcykj.com:88/yy?id=21249677
-忆星楚昭衍 - 这女滴身材真好,http://nas.jqcykj.com:88/yy?id=68269527
-小老虎 - 小老虎,http://nas.jqcykj.com:88/yy?id=23172058
-Twitch直播,#genre#
-MarvelRivals - !DROPS | [Swamp Gaming vs FlyQuest] - Main Stage Day 3 - Marvel Rivals Ignite 2026 GRAND FINALS,https://baheyi.pages.dev/twitch/marvelrivals
-Nix - Team Yandex vs Team Liquid bo5 0:1 BLAST SLAM IX Grand Final,https://baheyi.pages.dev/twitch/nix
-deepins02 - [2021] | !winline !tg,https://baheyi.pages.dev/twitch/deepins02
-ohnePixel - 🔴[DROPS] GTA 6 FULL PLAYTHROUGH *FINAL MISSIONS*🔴,https://baheyi.pages.dev/twitch/ohnepixel
-stylishnoob4 - 明日休むから今のうちに少しだけ,https://baheyi.pages.dev/twitch/stylishnoob4
-sasavot - БИТВА/КУЛИНАРОВ | @shadowkekw @ivansport_ @narek_cr,https://baheyi.pages.dev/twitch/sasavot
-Solo - 🔴Team Yandex [0:1] Team Liquid | BLAST SLAM IX: Grand Final w/ @геннадий @kyzko_doto @vtunedota !tg !BETBOOM !розыгрыш,https://baheyi.pages.dev/twitch/solo
-Leb1ga - ⚡️РОЗПАКОВКА ПОДАРУНКІВ НА ДН!!!!,https://baheyi.pages.dev/twitch/leb1ga
-LetsHugoTV - TIKTOK ABER WENN LACHEN = KAUFE EUCH ALLES // SIDEQUESTS // REACTIONS !revolut #werbung,https://baheyi.pages.dev/twitch/letshugotv
-BLASTDota - BLAST SLAM IX  Grand Final - Liquid vs Yandex,https://baheyi.pages.dev/twitch/blastdota
-Chess - Salesforce FIDE World Championship 2026 Game 5: SINDAROV V. GUKESH! Will There Be Fighting Chess?,https://baheyi.pages.dev/twitch/chess
-Papaplatte - 🟥 GEILER TYP MACHT GEILE SACHEN 🟥 20 UHR EINGESCHULT SHOW JUHU 🟥 MIT MASHA CLASH ROYALE ZOCKEN 🟥,https://baheyi.pages.dev/twitch/papaplatte
-JLTomy - [SUBATHON MIAMI] On se dirige vers notre campement ! (Match à 19h30) | !subathon !holy !free !astro !bfd !submiami,https://baheyi.pages.dev/twitch/jltomy
-Tfue - NON CHEATER POV,https://baheyi.pages.dev/twitch/tfue
-ZeratoR - 17h : MANDATORY vs EP (BO3) - MATCH ÉLIMINATOIRE - VCT 2027: EMEA Kickoff: Europe - Si on gagne ON VA EN PLAYOFF !!!!!!!!!!,https://baheyi.pages.dev/twitch/zerator
-CohhCarnage - A Great Day for GTA (6)! \o/ - New games MONDAY! - !SubGift - !Beanie is BACK in the store! - PS5 Pro - !Emberville (Jan 7th!),https://baheyi.pages.dev/twitch/cohhcarnage
-Gorgc - (EN) Yandex vs Liquid 0:1 - Blast Slam 9 - GRAND FINALS! - Official Co-stream,https://baheyi.pages.dev/twitch/gorgc
-bratishkinOFF - 🔴 БАГАЮ БАГАНУЮ ГТА 🔴 ГЛАВА III 🔴 ДЕНЬ: я уже забыл какой 🔴,https://baheyi.pages.dev/twitch/bratishkinoff
-Peereira7 - 🟥 MEJOR STREAMER🟥GANGATHON I🟥DIA 26🟥ELECCIONES🟥GAMING DAY🟥ROCKET🟥SCAM🟥OLIMPIADAS DE WII🟥JUEGOS GANGA🟥SHOW DAY🟥37K SUBS🟥CLIP FARM,https://baheyi.pages.dev/twitch/peereira7
-Jay3 - [NEW DROPS] MRI GRAND FINALS - MAIN STAGE DAY 3 | Follow socials --> @jay3,https://baheyi.pages.dev/twitch/jay3
-xRohat - CHARITY STREAM - TAG 29 | !spende !spendenziel | !wolt !revolut !inzone !supercell !scuf,https://baheyi.pages.dev/twitch/xrohat
-Payo - [DROPS] LVL 60 ROGUE PVP | FAST LEVELING !GUIDE | MY FIRST !IRL STREAM OUT,https://baheyi.pages.dev/twitch/payo
-NickEh30 - FAMILY FRIENDLY GTA 6! (Day 12),https://baheyi.pages.dev/twitch/nickeh30
-betboom_dota_ru - Team Liquid [1] vs [0] Team Yandex | Bo5 | Grand Final | BLAST SLAM IX | cast: @BLACKARHANGEL & @sheyl311 !предикты,https://baheyi.pages.dev/twitch/betboom_dota_ru
-ilrossopiubelloditwitch - 🏝️☀️30 DAYS 2.0☀️🏝️17:00 TATTOO HENNÉ🫟21:00 CENA A COPPIE💕23:00 ELIMINAZIONE💔00:00 BUSTA NERA🔥🚨ROAD TO 40K SUB🚨📆GIORNO 21📆,https://baheyi.pages.dev/twitch/ilrossopiubelloditwitch
-ごっちゃんマイキー - ストグラSeason2 148日目,https://baheyi.pages.dev/twitch/gocchanmikey
-羅傑 - 叉滴娛樂 11/29 星期日 晚上好 麻吉們 罪惡小羅 繼續前進,https://baheyi.pages.dev/twitch/roger9527
-Thebausffs - Grandmaster playing in grandmaster elo vs other grandmasters,https://baheyi.pages.dev/twitch/thebausffs
-HutchMF - FATTEST T-REX | EATING EVERYTHING | FATMAXXING DINO RUN,https://baheyi.pages.dev/twitch/hutchmf
-5opka - ЛУЧШИЙ СТРИМ // !донат !приватка !правила !funpay !тг,https://baheyi.pages.dev/twitch/5opka
-世亚预,#genre#
-世亚预 沙特 vs 韩国 - 中文解说95,https://live01-cn-ali.xqnbu.com/live/97037039_tsc.m3u8
-英超,#genre#
-英超 阿森纳 vs 曼城 - 中文解说96,https://live01-cn-ali.xqnbu.com/live/39599458_tsc.m3u8
-西甲,#genre#
-西甲 拉科鲁尼亚 vs 巴萨 - 中文解说51,https://live01-cn-ali.xqnbu.com/live/32833756_tsc.m3u8
+NBA,#genre#
+NBA 掘金 vs 猛龙 - 中文解说57,https://live01-cn-ali.xqnbu.com/live/77265361_tsc.m3u8
+NBA 老鹰 vs 尼克斯 - 中文解说56,https://live01-cn-ali.xqnbu.com/live/98994704_tsc.m3u8
+NBA 魔术 vs 活塞 - 中文解说55,https://live01-cn-ali.xqnbu.com/live/32862849_tsc.m3u8
+NBA 鹈鹕 vs 开拓者 - 中文解说58,https://live01-cn-ali.xqnbu.com/live/21654628_tsc.m3u8
 🇨🇳央卫视频道❶,#genre#
 CCTV1综合,http://8.137.121.66:20241/608807420
 CCTV2财经,http://8.137.121.66:20241/631780532
@@ -1123,7 +705,9 @@ CCTV-8 电视剧 (备用),https://yshipin.pages.dev/play/cctv8?src=ysptp
 CCTV-9 纪录,https://yshipin.pages.dev/play/cctv9
 CCTV-9 纪录 (备用),https://yshipin.pages.dev/play/cctv9?src=ysptp
 CCTV-10 科教,https://yshipin.pages.dev/play/cctv10
+CCTV-10 科教 (备用),https://yshipin.pages.dev/play/cctv10?src=ysptp
 CCTV-11 戏曲,https://yshipin.pages.dev/play/cctv11
+CCTV-11 戏曲 (备用),https://yshipin.pages.dev/play/cctv11?src=ysptp
 CCTV-12 社会与法,https://yshipin.pages.dev/play/cctv12
 CCTV-12 社会与法 (备用),https://yshipin.pages.dev/play/cctv12?src=ysptp
 CCTV-13 新闻,https://yshipin.pages.dev/play/cctv13
@@ -1131,6 +715,7 @@ CCTV-13 新闻 (备用),https://yshipin.pages.dev/play/cctv13?src=ysptp
 CCTV-14 少儿,https://yshipin.pages.dev/play/cctv14
 CCTV-14 少儿 (备用),https://yshipin.pages.dev/play/cctv14?src=ysptp
 CCTV-15 音乐,https://yshipin.pages.dev/play/cctv15
+CCTV-15 音乐 (备用),https://yshipin.pages.dev/play/cctv15?src=ysptp
 CCTV-17 农业农村,https://yshipin.pages.dev/play/cctv17
 CCTV-17 农业农村 (备用),https://yshipin.pages.dev/play/cctv17?src=ysptp
 北京卫视,https://yshipin.pages.dev/play/bjws
@@ -1169,6 +754,7 @@ CGTN 英语 (备用),https://yshipin.pages.dev/play/cgtn?src=ysptp
 CGTN 法语,https://yshipin.pages.dev/play/cgtnfr
 CGTN 法语 (备用),https://yshipin.pages.dev/play/cgtnfr?src=ysptp
 CGTN 俄语,https://yshipin.pages.dev/play/cgtnru
+CGTN 俄语 (备用),https://yshipin.pages.dev/play/cgtnru?src=ysptp
 CGTN 阿拉伯语,https://yshipin.pages.dev/play/cgtnar
 CGTN 阿拉伯语 (备用),https://yshipin.pages.dev/play/cgtnar?src=ysptp
 CGTN 西班牙语,https://yshipin.pages.dev/play/cgtnes
@@ -1178,6 +764,7 @@ CGTN 纪录 (备用),https://yshipin.pages.dev/play/cgtndoc?src=ysptp
 CCTV-4K 超高清,https://yshipin.pages.dev/play/cctv4k
 CCTV-4K 超高清 (备用),https://yshipin.pages.dev/play/cctv4k?src=ysptp
 CCTV-8K 超高清,https://yshipin.pages.dev/play/cctv8k
+CCTV-8K 超高清 (备用),https://yshipin.pages.dev/play/cctv8k?src=ysptp
 CCTV 风云剧场,https://yshipin.pages.dev/play/cctvfyjc
 CCTV 第一剧场,https://yshipin.pages.dev/play/cctvdyjc
 CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
@@ -1201,7 +788,6 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 汕头经济生活,http://121.199.48.54/live1/gdsttv.m3u8?id=gdsttv2&usign=St-G4jKwcPTGDUhxDP3w9Q
 汕尾综合,https://iswtv.swrtv.com/live/xwzhpd.m3u8
 红星,http://120.198.86.186:9901/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
-岭南戏曲,http://120.238.84.45:9901/tsfile/live/1095_1.m3u8?key=txiptv&playlive=1&authid=0
 廉江综合,http://183.239.248.218:8181/tsfile/live/1048_1.m3u8?key=txiptv&playlive=1&authid=0
 🇨🇳湖南频道,#genre#
 湖南经视,https://phoneal.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNJSMPP360.m3u8
@@ -1237,12 +823,13 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 嘉善新闻综合,https://p2hs.vzan.com/slowlive/633251673265558519/live.m3u8
 平湖新闻综合,http://l.cztvcloud.com/channels/lantian/SXpinghu1/720p.m3u8
 萧山新闻综合,http://l.cztvcloud.com/channels/lantian/SXxiaoshan1/720p.m3u8
+桐庐综合频道,https://31666.hlsplay.aodianyun.com/tv_radio_31666/tv_channel_3566.m3u8?auth_key=4867613167-0-0-7e4d136d59c046f779f0c50461de5fe5&extra_key=ZsnRdSSZsd_55ssIU7GXV9vL2bVgmdCUfbd0zhEWRYtF1fIJa_P34oEH8HVCgRtNY3GLWcIgRP1lO0kocw3d7cCCfJYKu980fDypjkFzkHzqrB4amtUEsglZvsGvzYzoDZyioKwM9H2EUg0PFXBSWFJ1WyLLQNoQey-Q6kSGklw
+余杭综合频道,https://29371.hlsplay.aodianyun.com/lms_29371/slow_channel_master_seat_1445826801.m3u8?auth_key=3300411293-0-0-273f15e1d217965ba192be222ea38b2d&extra_key=V8uEmh_EXr1eVHhCsqQdCb2KQpy3kbF4Lfrf1S8rAZfBbea83rMZ6uqfZL74iDr9sfX_YL2E_25HrvU_mbtZh3ifdtd3R0IP_tWpoeTaMP3EUgp-m3whWwmoBhHzmq7QlJkExjuwjfwj_lLUpyUtp6oiMrocqaUoGIgnjsNh9WM
 余杭未来E频道,http://l.cztvcloud.com/channels/lantian/SXyuhang3/720p.m3u8
 嵊州新闻综合,https://l.cztvcloud.com/channels/lantian/SXshengzhou1/720p.m3u8
 诸暨新闻综合,http://l.cztvcloud.com/channels/lantian/SXzhuji3/720p.m3u8
 上虞新闻综合,http://l.cztvcloud.com/channels/lantian/SXshangyu1/720p.m3u8
 上虞新商都,http://l.cztvcloud.com/channels/lantian/SXshangyu3/720p.m3u8
-新昌新闻频道,http://42483.hlsplay.aodianyun.com/tv_radio_42483/tv_channel_1361.m3u8?auth_key=4822776050-0-0-4962c7b74dc899703bfbba3439ce0fe2&extra_key=2vtD8BdG6zU_tdWMbQ3NhQgb0T-EUej6APZOEIIFMIXy-Qo8suohFB31MQ8Yfs4NbDBbjUuK1dm9poPK9TNHJYi1LmeV9yFZW7PGDnAVdPRc8Bfn3G_z-YHOF4oWZDkwlpDzJEnv0XpVyYEvaYWovw2FApRPUzlQ8OMBCXApCo07Yd3A2mNI9LAy51E0B4zV
 洞头综合频道,https://hls.quklive.com/live/play-sh-21.quklive.com/1735612228127376.m3u8?auth_key=2076143235-cf7ae587445f46709dd7d598fb94b9d3-0-64f257e587fc4d964d6041ce4811ae14
 瑞安新闻综合,http://play-sh-21.quklive.com/live/1681269183807252.m3u8?auth_key=2033114999-67ff99bfbe1b4577b013750618ffce6b-0-454401c27452e83159ca9466ef742db2
 长兴新闻综合,http://play-a11.quklive.com/live/1689126294179076.m3u8
@@ -1289,6 +876,7 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 北京新闻,http://38.75.136.137:82/live2/btv.m3u8?id=btv9&usign=St-G4jKwcPTGDUhxDP3w9Q
 北京卡酷少儿,http://38.75.136.137:82/live2/btv.m3u8?id=btvkk&usign=St-G4jKwcPTGDUhxDP3w9Q
 北京卡酷少儿,http://125.93.74.27:9002/tsfile/live/1005_1.m3u8?key=txiptv&playlive=1&authid=0
+延庆电视台,https://videoplaynew.yanqingrmzx.com/yq/ds.m3u8
 🇨🇳上海频道,#genre#
 上海都市,http://38.75.136.137:82/live2/shkk.m3u8?id=shylhd&usign=St-G4jKwcPTGDUhxDP3w9Q
 五星体育,http://38.75.136.137:82/live2/shkk.m3u8?id=wxtyhd&usign=St-G4jKwcPTGDUhxDP3w9Q
@@ -1316,13 +904,12 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 铜陵新闻综合,https://p8.vzan.com/slowlive/536089074155663092/live.m3u8?zbid=639013&tpid=814175747
 亳州综合频道,http://zbbf2.ahbztv.com/live/416.m3u8
 亳州农村频道,http://zbbf2.ahbztv.com/live/418.m3u8
-马鞍山新闻综合,https://live.masbcx.cn/37da93f77452420d8990a9e91d865b81/94a165a5a7104676b7c68e39b4917d20.m3u8?auth_key=2334657789-9dd6b0079eb842f3a29bba1254dfedc3-0-2175f4b991c6e69d890d998237654a14
-马鞍山科教生活,https://live.masbcx.cn/fe60c7f6a746404590186208394ceb43/935bce782af148c18a8048eabb0d7afa.m3u8?auth_key=2334657804-859d6a4ae6094480b20ff635612cd14d-0-8151ea4280c5f6a71fad438456ffa6df
+安庆新闻综合,https://aq-live.media.xinhuamm.net/r/252b77197b104e1aa2456481204fb656.m3u8?auth_key=2341308330-0-0-4e8ffbdb0c0dcfab23e1b8962730f59d
 固镇综合,http://www.guzhenm.com:7001/hls/hd-live.m3u8
+阜南新闻综合,https://xhmm-new-live.media.xinhuamm.net/liveNoRecord/a42bf9ee9c224a44a393aafc33990c78_111ae5a842ff4b32ab277ed1d9e216c5.m3u8?auth_key=2017017629-3866c768f70a4b47a2352f7b746e7bc1-0-1470ba4cbd641cbe479da8838d3396da
 广德新闻综合,https://live.gdtv.ah.cn/live/newsTV.m3u8
 泾县新闻综合,https://apisave.jxnn.cn/hls/xwzonhe/playlist.m3u8
 淮北矿业新闻综合,http://xcblive.hbcoal.com/3/sd/live.m3u8
-祁门综合频道,http://file.qmxrmt.com/nmip-media/channellive/channel108622/playlist.m3u8
 涡阳新闻综合,http://220.180.124.18:888/live/ch2.m3u8
 🇨🇳江西频道,#genre#
 南昌资讯频道,http://121.199.48.54/live1/jxnctv1.m3u8?id=jxnctv3&usign=Gp4j6VjOiQ7iqQ83XxobXw
@@ -1341,11 +928,10 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 🇨🇳湖北频道,#genre#
 武汉新闻综合,https://livestream.hannews.com.cn/hannews/1511-hannews.m3u8?txSecret=d5f030dd267db26d2311752e7cfcea76&txTime=6B352A80
 襄阳经济生活,https://34911-live.hlsplay.aodianyun.com/tv_radio_34911/tv_channel_2675.m3u8?auth_key=3341354196-0-0-4f57d23b9b993662753a7fcc254d244d&extra_key=DvfpyLJ32Vv8klXZFfP-IuLn8RqvXLeY1cyJjgBe8SL4ayNpI7gvFlgroM_-85oAJpNCVJbKFDvFkEhrbok3c1x_3s0yqt_jYRqUczWbiRGefRfLwgZaPDbUv0FS0c4Li6h03g-xAkuRHmAGMLa2n144WBXri9f7s2VqOvjmPjU
-恩施综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3724.m3u8?auth_key=3343948639-0-0-2013033e7387b223462cf589f42165be&extra_key=4dFR5nbE7e2wlPVt9fGW3I9dMs_6vOMmMulksfXRVMRZ3McWXFl1B_KcjKTbOtI9v7tGfC2nyigdP5WWERhRbM_nvplj2wnihrjeodS3JaBXawhq5XkOojpCQYLTbZhvBqhEhsWBDE8UyWGd-NcD3diruTU0EWem6iYqOFvYAhE
-恩施文旅,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_1811.m3u8?auth_key=4857760464-0-0-ecabcbf26d39dc20cde584db2fa2a053&extra_key=D1dJezG95YTkYytoe8tr2Qhf-jhFFJmJpij9JNzLnfjYgxE5Q69rjZT1b2VrOxeb2zvhRo107e0Ze_h5agVjcLhNxl4RzjBShtdz-pQKUqaNbHnJMUJaS637QCoHNkKlJAb5i0lkR8MlxmIB6LIGojFm8kqvpZp_pI7SG10olDg
+宜昌综合,https://liveplay.ycrmt.cn/sxgd/zhpd.m3u8
+宜昌旅游生活,https://liveplay.ycrmt.cn/sxgd/lysh.m3u8
 荆门新闻综合,https://jingmen-live21.cjyun.org/10101/s10101-jmnews.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-9bbdf1e961c3ba64dcd8d00f6d5dfff0
 随州综合,https://34766-live.hlsplay.aodianyun.com/guangdianyun_34766/tv_channel_304.m3u8?auth_key=3333682892-0-0-497cb2bef0028f8b82ffbe5fc1e09208&extra_key=MYIzMzDNkkO34SvKX01HRqWNLlIlMiozsgdPDjQWovHuYHXmqNSxD7au9VtsJAjGivdXyQSnPkh_td3o8B3b9m6609TBdzlyh1LeaB2sz--cF3LdahdXzPicDKFxyqgn5BhCKL15L61x3kKS8FWLkmo7KBjSHXicYd6lxhTiDes
-咸丰新闻综合,https://46240.hlsplay.aodianyun.com/tv_radio_46240/tv_channel_3567.m3u8?auth_key=4867549325-0-0-cc7ce201270f1bfda8bd5c54e0e5739c&extra_key=hKfYhS2z6614oV0yCs-AFVt7IpvlJJgoGCHOij1q2onFz-Yr5Us2Cd41rIlv4l1XjWrMXCVgYMdOmrNAgjF2W_2a6vxf1HxtHHoYEC6BCIqSeo4VGtaHFxadD2xtzAtmsjFPKB3DP_Ev_ci_KC8TQllAks-AnwmJWoohc4XLA6Q
 麻城综合,https://video.yscxy.cn:8888/mctv1.m3u8
 嘉鱼新闻综合,https://jiayu-live21.cjyun.org/10131/s10131-jyzh.m3u8?auth_key=1798732799-ced13be0a8ae11efa7dfa7dfd677b8f3-0-90997969c48171e39b738519231accac
 江夏新闻综合,http://59.175.226.142:280/gb28181/xwzh.m3u8
@@ -1360,6 +946,7 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 大足综合频道,https://yypull.cbg.cn/applive/dazulive01/playlist.m3u8
 江津新闻综合,http://222.179.155.21:1935/ch1.m3u8
 忠县综合频道,https://yypull.cbg.cn/applive/zxtv2/playlist.m3u8
+黔江综合频道,https://yypull.cbg.cn/applive/qjpd1/playlist.m3u8
 万盛综合,https://yypull.cbg.cn/applive/wslive01/playlist.m3u8
 荣昌综合频道,http://183.64.181.25:40023/rongchang01.m3u8
 🇨🇳四川频道,#genre#
@@ -1380,11 +967,12 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 双流综合频道,https://p2hs.vzan.com/slowlive/371673471833525863/live.m3u8
 新都综合频道,https://guangbo-pull.magcloud.net/guangbo/xdtv.m3u8?sign=5216e5562b22045390a0ba97dbed5f6e&t=1800508995
 珙县新闻频道,http://m3u8.chuanqigongxian.cn/nmip-media/channellive/channel100449/playlist.m3u8
+筠连综合频道,https://play.dameijunlian.cn/live/10004131.m3u8?auth_key=1783733887-0-0-a1440d3435267d785dcbbe1629a42558
 叙州综合,http://miku-hls.xzcmw.net/jdh-live-miku/112703-374.m3u8
 大竹新闻综合,https://lmt.dazhutv.cn/live1/live1.m3u8
 宣汉综合,http://livexuanhan.chinamcache.com/live/push1.m3u8
 阆中综合,https://p2hs.vzan.com/slowlive/798833473879633259/live.m3u8
-仪陇新闻综合,https://live.yilongnews.com/live/ylzhpd.m3u8?auth_key=1741134122-0-0-fbf8d764c05b0a2547234f0f9f64e4b6
+营山电视台,https://file.ysxtv.cn/nmip-media/channellive/channel101492/playlist.m3u8
 黑水新闻综合,http://live.schstv.com:90/live/xwzh.m3u8
 金川新闻综合,http://live.jinchuanrmt.com:90/live/zhxw.m3u8
 金川乡村频道,http://live.jinchuanrmt.com:90/live/jcxc.m3u8
@@ -1397,6 +985,7 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 洪雅综合,https://dg1sy-livehls.migucloud.com/live/TIMV9AKA_C0/playlist.m3u8
 彭山综合,https://play.psrmt.cn/live/ZYADBGLP_C0/playlist.m3u8
 青神综合,http://lmt.scqstv.cn/live1/live1.m3u8
+仁寿综合,https://play.scrstv.com.cn/TV/xwzh.m3u8?auth_key=1724660870-0-0-a245e661caf0188f84e8e486754a80ce
 安岳综合频道,https://aytvpull.ayrmt.com/live/zystream_1781506770.m3u8
 乐至综合,http://175.155.106.72:89/live1/live1.m3u8
 会东综合,http://exfile.schdxww.com/nmip-media/channellive/channel100055/playlist.m3u8
@@ -1446,6 +1035,7 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 江川综合,https://zb-live.ynurl.com/jiangchuan/ad8dc86f-f35a-4203-85f0-dfd0eef52d18.m3u8
 昭通一套,http://hwapi.yntv.net/9nwc4s/y7445b.m3u8
 🇨🇳甘肃频道,#genre#
+甘肃移动电视,https://live.gstv.com.cn/live/j6od116.m3u8
 靖远综合频道,https://play.kankanlive.com/live/1756882864967208.m3u8
 玉门综合频道,http://live.yumentv.cn:30600/hls/_PfBKgfNR/playlist.m3u8
 🇨🇳西藏频道,#genre#
@@ -1456,6 +1046,7 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 🇨🇳新疆频道,#genre#
 喀什综合,https://hls.quklive.com/live/play-sh-21.quklive.com/1777450703585117.m3u8?auth_key=2092810703-bca859063ba54d7e86a4f4062063ad93-0-50d562a8a9d92d1164de92cb6d54daea
 喀什二套,https://hls.quklive.com/live/play-sh-21.quklive.com/1777511615189085.m3u8?auth_key=2092871636-a39d8614688744d0b170b856b086ba80-0-33900446b83fa0b5befeb6bedbcd51a0
+巴音郭楞州蒙语,https://tvout.loulannews.com/bztv/2.m3u8?auth_key=1776679180-0-0-dd777b72a7ed5965e073fb59db4d40fb
 巴音郭楞州维吾尔语,https://tvout.loulannews.com/bztv/3.m3u8?auth_key=1776679198-0-0-20cb76ede5873f9cc8164f6dc7ae1817
 巴音郭楞州教育,https://tvout.loulannews.com/bztv/4.m3u8?auth_key=1776679213-0-0-555047a122363c702a7fadbe494fdb0a
 塔城一套,http://218.84.35.38:3000/m3u8/live/tctv-1/index.m3u8
@@ -1475,12 +1066,15 @@ CCTV 怀旧剧场,https://yshipin.pages.dev/play/cctvhjjc
 🇨🇳山西频道,#genre#
 晋城新闻,http://live.jinnews.com.cn/xwzh/sd/live.m3u8
 晋城文化生活,http://live.jinnews.com.cn/ggpd/sd/live.m3u8
+吕梁新闻频道,https://live.llxw.cn:8088/rftlive/b8786a5cba024cd0938dbd3268b058f5/b8786a5cba024cd0938dbd3268b058f5.m3u8
+吕梁公共频道,https://live.llxw.cn:8088/rftlive/58f7e2682964437f96163ffc73f2d941/58f7e2682964437f96163ffc73f2d941.m3u8
 壶关电视台,http://zmjp3jin.live.sxmty.com/live/hls/268fe96f955d496db37fb10bb887cda9/fc196029d289449ea524a94a95379a0d.m3u8
 平顺综合,http://player4.juyun.tv/tv/149466149.m3u8
+上党区电视台,http://zhibo.czmarathon.net/cdd/TVLive.m3u8?auth_key=1724143889-0-0-929d4ecd8b7700822ec202b14ebc6c3c
+屯留综合频道,https://f3jok3az.live.sxmty.com/live/hls/ebaa2bf2e7f94dc79d4e642ac76d2415/0d97361a940348729fbd0ee3f4eb9e47.m3u8
 古交综合,http://pili-live-hls.189.i2863.com/i2863-189/live_189_170656.m3u8
 阳曲综合,https://83awgyp5.live.sxmty.com/live/hls/6f6f4b36f9bd42628b718b595ba507ed/724b7e8907a8414d873eb2a2f69bfa18.m3u8
 怀仁综合频道,http://1yp7hc5p.live.sxmty.com/live/hls/bff8529922344209985b6e49baa9555a/efa2543628fc4a7ea93d3d6c975f77dc.m3u8
-平鲁综合频道,http://player4.juyun.tv/tv/167019161.m3u8
 安泽综合,https://qnwjgp6u.live.sxmty.com/live/hls/dbc13d75496d4203ae47dbefbc4ecec2/f6f863a0944346819c63bb413b5bd35c.m3u8
 古县综合,https://l2fpdktp.live.sxmty.com/live/hls/e4c3b363cc4549788e2d983f403e07db/d99ce1eb686e41b9afc888110bd95aa7.m3u8
 太谷新闻综合,https://p2.vzan.com/slowlive/596867413819827251/live.m3u8
@@ -1583,15 +1177,16 @@ YBTV-2,https://srs.iybtv.cn/video/YBTV21/index.m3u8
 内蒙古农牧频道,http://play1-qk.nmtv.cn/live/1769652168071023.m3u8
 内蒙古少儿频道,http://play1-qk.nmtv.cn/live/1769652083789030.m3u8
 呼和浩特新闻综合,http://play1-qk.nmtv.cn/live/1735545967595013.m3u8
+鄂尔多斯新闻综合,http://play1-qk.nmtv.cn/live/1735546299241021.m3u8
 包头新闻综合,http://play1-qk.nmtv.cn/live/1735546150395017.m3u8
 赤峰新闻综合,http://play1-qk.nmtv.cn/live/1735546697341033.m3u8
 兴安新闻综合,http://play1-qk.nmtv.cn/live/1735546886977046.m3u8
-呼伦贝尔新闻综合,http://play1-qk.nmtv.cn/live/1735546791130040.m3u8
+通辽新闻综合,http://play1-qk.nmtv.cn/live/1735546745882037.m3u8
 巴彦淖尔新闻综合,http://play1-qk.nmtv.cn/live/1735546423467029.m3u8
 阿拉善新闻综合,http://play1-qk.nmtv.cn/live/1735547046115053.m3u8
 乌兰察布新闻综合,http://play1-qk.nmtv.cn/live/1735546836103043.m3u8
+乌海新闻综合,http://play1-qk.nmtv.cn/live/1735546358166026.m3u8
 乌海都市生活,http://live.wuhainews.org.cn/dssh/sd/live.m3u8
-锡林郭勒盟一套,http://play1-qk.nmtv.cn/live/1735546994821050.m3u8
 🔥港澳台频道,#genre#
 CATCHPLAY电影台,http://167.88.62.43:64003/0.ts
 翡翠台,http://cc.123.rr.kg/163189/fct
@@ -1609,7 +1204,14 @@ HOY78,https://fast.hidns.vip/163189/hoy78
 中视箐采,http://167.88.62.43:64009/0.ts
 天映频道,https://cdn3.indevs.in/stream/live/typd/
 天映经典,https://cdn3.indevs.in/stream/live/ccm/
+iQIYI,https://cdn3.indevs.in/stream/live/iqiyi/
+Astro欢喜台,https://cdn3.indevs.in/stream/live/hxt/
+Astro AEC,https://cdn3.indevs.in/stream/live/aec/
+TVB Plus,https://cdn3.indevs.in/stream/tvb/tvbp/
 TVB Plus,http://167.88.62.43:64012/0.ts
+TVB星河,https://cdn3.indevs.in/stream/live/tvbxh/
+凤凰中文,http://bobohome.ignorelist.com:20247/fengshows?id=2.m3u8
+凤凰资讯,http://bobohome.ignorelist.com:20247/fengshows?id=1.m3u8
 凤凰香港,http://bobohome.ignorelist.com:20247/fengshows?id=3.m3u8
 凤凰美洲,http://mtayeh.ottb.xyz/live/774710333494/659822672281/58610.ts
 RTHK31,https://fast.hidns.vip/163189/rthk31
@@ -1621,6 +1223,7 @@ RTHK32,https://fast.hidns.vip/163189/rthk32
 娱乐新闻,http://cc.123.rr.kg/163189/ylxw
 美食星球,http://167.88.62.43:64017/0.ts
 好消息综合,https://dqhxk7sbp7xog.cloudfront.net/hls-live/goodtv/_definst_/liveevent/live-ch1-2.m3u8
+重温经典,https://168.sryze.cc/163189/cwjd
 人间卫视,https://5ddce30eb4b55.streamlock.net/bltvhd/bltv1/playlist.m3u8
 唯心电视,https://mobile.ccdntech.com/transcoder/_definst_/vod164_Live/live/chunklist_w1177047531.m3u8
 CGN中文,https://d3e05csss9c272.cloudfront.net/out/v1/f0bf71c57581470fb9379f603e8f5d83/CGNWebLiveCN.m3u8
@@ -1680,6 +1283,7 @@ Now Sports 精选,https://iptv.yang-1989.xyz/hk/qj7vdb.m3u8
 HOY TV,http://caonima.898757.xyz/l/sueFnqNhKzPbQmmn-ohnxWdxl4N5A0XUxmUtXC3eOFUOnDm8dQRn28WZwdDvjtIN/index.m3u8
 HOY资讯台,http://caonima.898757.xyz/l/r5oOU8dcVIKbexO7SMncD_f0HlDg4U8eZR5T5BvMxltYB6EXsRCS89fivTaie7qU/index.m3u8
 凤凰香港,http://caonima.898757.xyz/l/6Mz4CJH_-HYmSJysqpNwA0M1fNJzQckCMoKDinHyvxMBHB_NgoTsfpd1ePBCvsBv/index.m3u8
+凤凰中文,http://caonima.898757.xyz/l/CCS2Dywd11Nfz558QSIxYOgVMBQcSDy3dki6hOct9j1Vc-aWspWNepSYXHpUgHiM/index.m3u8
 凤凰资讯,http://caonima.898757.xyz/l/QrK9mDo1AKKpqDyB36_0wdnWE7irPD5ExBxwYxR7zSq2L6u_t1NmXUaJJMs0mo-D/index.m3u8
 凤凰香港,http://caonima.898757.xyz/l/Fzj-Mxli_e0MgKO8RPvNNoX-ZdeEiLI-6Gszewd5fniRKoLKNvyT7YIbbGm2-Iwb/index.m3u8
 翡翠台,http://caonima.898757.xyz/l/HvDtxkzw6ZxnJVlQX0N--WVH-_URUDs3nb_qIa7sgHy2GBvmaWRtX72P08dKrkkc/index.m3u8
@@ -1689,51 +1293,63 @@ HOY资讯台,http://caonima.898757.xyz/l/r5oOU8dcVIKbexO7SMncD_f0HlDg4U8eZR5T5Bv
 戲曲台,http://caonima.898757.xyz/l/HSzmb1WazfOo8XUjJLEi4D5TSNyryNcaiF7uG7allDFO2hUCCzwgPsQ6NE2azaA1/index.m3u8
 娛樂新聞台,http://caonima.898757.xyz/l/E7kpjGEIeKYi0gM3VDEMEZGzrX_0RAvPxDJ46P0XlCOshefgRbrsH-aJHX-RYIEY/index.m3u8
 黃金翡翠台,http://caonima.898757.xyz/l/FyS9u0Ya1NMgen9er0acilVIiKjBk4q7LQyZMIqddcutNKGzc-qLQyQRtp22U10M/index.m3u8
+千禧經典台,http://caonima.898757.xyz/l/I1DNJl0MeOWga0tWW_4XGGfU0QCfp9NFrPVLJA6GOwTjCGLeouJKmIhhEzCcyJAc/index.m3u8
 華語劇台,http://caonima.898757.xyz/l/OQ8mVYAFzQgfNyRQXgw6J8kPuN4qeihm2xN3j2qn0UD30Pov4G1ufDXmRLiqFFNh/index.m3u8
+粵語片台,http://caonima.898757.xyz/l/oDu-Q8DHMECq5DQIuIcXX6cQNCa1hhIg-tB1ZwSLTuAgLUFk0Vy1HlukdSMzGHs7/index.m3u8
 亞洲劇台,http://caonima.898757.xyz/l/xd49k00Ef-RW6i1EmTLH9nzlYL9xv3_hc1hO2b2svg95M9RtrETDrl1yKAgJ5mkn/index.m3u8
 Thrill,http://caonima.898757.xyz/l/OzzIFyDZvsMIPJWOBXa71BpuJ4jLAWlXEqzN-rJzGvXwjAKT0A9n4kCw-Ukpr6lX/index.m3u8
 天映經典頻道,http://caonima.898757.xyz/l/YuYmmo0HzQrG_JFQgbbAT9wYaMgfhgkLnUHD__ly5eyTzzT24DCZw-xSq12XTc4x/index.m3u8
+中國電影頻道,http://caonima.898757.xyz/l/9C3rvVnU8svhrqWAQeqwkJwt08sGNB0zPZYfJLBWocIR9lE-afeYhn-y3i5IRT_H/index.m3u8
+ROCK Action,http://caonima.898757.xyz/l/VkoFuHYj3vDsYqPTAsSsEthElEvraYWO6D4VjaEBhHY5IMoCMgFJq5Hr4obfrbOA/index.m3u8
+ROCK Extreme,http://caonima.898757.xyz/l/pty4yZ39yHNssFNFBDtSRsREU-Q1jWUj1YA3Jtb3YNQKBXNpdwJj94DdmkUCSE-j/index.m3u8
 ROCK 綜藝娛樂,http://caonima.898757.xyz/l/nX28UkEzUaK22whMTv5bL53C4KBn7o4t1JgVAWM0BsxmZGZuqm1eOQGVoQo97RpJ/index.m3u8
 KIX,http://caonima.898757.xyz/l/GEmG3wAGpgcDvi40I7DMpCbnuYrQlRDQXWBTwUvgRuc0OM02FBrC952M3tPAOtYa/index.m3u8
-Love Nature 4K,http://caonima.898757.xyz/l/z3FRz_-BhoLbvgSHGkZdsT2YPdxMzdfyeOlSWBa2QL3qileK29OIlC_xbzQKKmdi/index.m3u8
+Love Nature,http://caonima.898757.xyz/l/OuWze-wvqFA3lCD5A5t5O_zn39VHhHmvR1XwlA1PfpFgR4PuU2kJXrA7fOzKI0h7/index.m3u8
 Global Trekker,http://caonima.898757.xyz/l/yR7EmMaI3v-sD88Uymr6w38iphq6vFqcK8q_5T-RYRiiaHYiT1bLVH68Y0ezgv9C/index.m3u8
 tvN,http://caonima.898757.xyz/l/k3dcGjJlvW4jijfPhZbB15_yUgA8uTJGknICq5yDYtRGhIH4U4fWvs9Md7KQ0DPP/index.m3u8
-無線衛星亞洲台,http://caonima.898757.xyz/l/KnRbwpl_n_I87AvbIYHliS6lrQA2HbIb3P3M6yViZdrk27keXhrzR8RrYqECSAQc/index.m3u8
 創世電視,http://caonima.898757.xyz/l/-sjX7Kud3BEEymRUfhkUZo1ekzWCidHhn6slB44wN5Zp5ft7PNlyVAOtkIe5nuh4/index.m3u8
 PopC,http://caonima.898757.xyz/l/6A8hhtdS8OdEvUUu7N6ZTFfX44OULwLRA8TH5rwXvG-yOk0AbihBsqRnIYX11DRW/index.m3u8
 無線衛星新聞台,http://caonima.898757.xyz/l/e8IR5_nJUSwVznz989G8M0zrXiWzSkDgDi1WvzHBGi_7wNRbu_rFKTUJVYefqa8o/index.m3u8
 亞洲新聞台,http://caonima.898757.xyz/l/JK8tzvVIyyLdQtZUC3R5ah5u5_T88cPtmce7r4n4PsYrb7Luku_qJumx4ThAk4Ik/index.m3u8
 半島電視台英語頻道,http://caonima.898757.xyz/l/Ua_0sASiHAdz3SWLlqMifMTwsvrteUUaCDW2AVaWXEKj_BMU6RWM7LCdfBod2Lw6/index.m3u8
 France 24,http://caonima.898757.xyz/l/AFc8VOTRtujS5o2YIm0HhRbrISuef3I966RMx_5-BRi_Pn62uettszmDlR9c2Tek/index.m3u8
+DW,http://caonima.898757.xyz/l/JEBAW79_ShAkH2uVioCNlmC_yjf4Xu4eVfzb2wU1xvW9Frbmo_JyYDaBukoa-_fX/index.m3u8
 NHK World-Japan,http://caonima.898757.xyz/l/CgSPiFrMC_fX6O0RYNRFx4Xdjzixzh4mpFdYk62ha-YE7agcuh4KxAlVw1-xNTDw/index.m3u8
 Arirang TV,http://caonima.898757.xyz/l/vB34u-aMo4W3t1WqPV7mdQm6hl4coiFjYWrs1YPHAoP5fs_Z0SFNkvfpHPz2PpYm/index.m3u8
 myTV SUPER 直播足球2台,http://caonima.898757.xyz/l/yNGG2jngSGiOEthicV0IRaic9dKuzRkIZCwURRimQrH4-PA6wK2yMbIcvBTC-ZSP/index.m3u8
 myTV SUPER 直播足球3台,http://caonima.898757.xyz/l/d_hpnA-RxBTZq68X9mf1xLhVQGCMzzuuA0Jy7-FQvtS9gX7rIzNokqB5Z8vt9UPf/index.m3u8
-myTV SUPER 直播足球5台,http://caonima.898757.xyz/l/G7Hfo2k3e9JtbFgCHMa3gc7Xaq5t-JoqJOG0L4Vn-dFNEfVM5cm6gIz5TjgpZU0r/index.m3u8
-myTV SUPER 直播足球6台,http://caonima.898757.xyz/l/yPrE_PusoOjVPdmcIFpxMxXiDWwvEEgGNK-IElbI1esK5snbSQda4z1pX8r12Rfm/index.m3u8
-myTV SUPER 直播足球7台,http://caonima.898757.xyz/l/aLPbbVT76fywz8Dq2dtRlepBXiOAfL0RHSTn84iaCTuJXanvGjtZu1Qw0GMbkprO/index.m3u8
-互動窗 2,http://caonima.898757.xyz/l/sjSQhonuYi0n6bebk0sFe60aoE9ry-Dg80nHcizEh0bmAIanmiOnsWJ3Md8WSGfN/index.m3u8
+myTV SUPER直播足球4台,http://caonima.898757.xyz/l/Oor2LRamG-drY_mmQ1RVn3BEdd9hx-3uDhj-Ugo92jlYVeXmnHHQNAPXWCG42Y9V/index.m3u8
 SUPER Kids Channel,http://caonima.898757.xyz/l/1DeVJAxnaI1CBRzCB9wqa0Uz-6k0wnSdnMQJILmXTPw-8wc5gQGMXlAC5wUQf_R6/index.m3u8
 ZooMoo,http://caonima.898757.xyz/l/iRlImdn-lF3ILSYKRRcGnSoNjT4PK3OMBhztd42iUFuJNu-UA5JMeoCsiA_-mI2z/index.m3u8
-Action Hollywood Movies,http://caonima.898757.xyz/l/oa0LSKSMrNhEfSJkKD2ctCtfw6hPqu-O-cL557lXSMHZZpW9fRCyhmVR0kz_hgwO/index.m3u8
-NewsWorld,http://caonima.898757.xyz/l/AwAC3faAgTkLOuzEJ-1iRgh_txYqFnpcEg_PFyEaliaQsFqAk7NakuLzmHysh2W2/index.m3u8
+Nickelodeon,http://caonima.898757.xyz/l/Hum7ImcfTAvrw7bJjqZ8WFBr4eZJu0tReL-InY5qFHAWBv48hS02jDkH-eoeY43L/index.m3u8
+Nick Jr.,http://caonima.898757.xyz/l/UEitopnI0sEx9o53-kRZTwASjrkL3zxBf4FtoOAM40Jl57slPHD-6l6ml7VykJt1/index.m3u8
+SUPER 獎門人,http://caonima.898757.xyz/l/f-DEWB1W0ZnVtilxqdpGBVl6R5xfaHAAZx37qu54c-tcHmk_UhXxwEIazgTL0cwR/index.m3u8
+SUPER EYT,http://caonima.898757.xyz/l/59HqCZ2bzJj_vKLMXryXIbCDkQxQ2T1e34nE0bHlTPJKYgauE45aOmaY3wOLrMtV/index.m3u8
+SUPER 識食,http://caonima.898757.xyz/l/x5F3-6oTT8kVG2cd9fXdYswoQIB6uJBxYb411uu5ZyM23z38GZ6gwaFepnexH9j-/index.m3u8
+SUPER 識嘆,http://caonima.898757.xyz/l/EyUy3XA0b5MjNYCYhXtj4zvDw0z048e5_e9SNKKgBkaiia6xDjdeL_uEK2GpyErD/index.m3u8
+SUPER Music,http://caonima.898757.xyz/l/iX1sUzZzg7sgLIx_KHwwUtlh1rR37zNVqeziaPyotQRtufZEzrpummads08jwcuh/index.m3u8
+SUPER 金曲,http://caonima.898757.xyz/l/xQdgs5wUKO7QrxLlFTlS_zbLOFXUeovdDCUcvItZ54RqtqMlVsria7QYFzxaWPbe/index.m3u8
+SUPER 煲劇,http://caonima.898757.xyz/l/VuQe2jGoMcLYRQ2HI699fcP8yfMrZ8uVw51tM2Gvg-sBewv3mgQzWWFOZOwA9Oli/index.m3u8
+SUPER 單元劇,http://caonima.898757.xyz/l/4Q4aUKYscZdK3xeGWGKI40BYaJOe08UGDOF0FWDxHk_YTcsbxdYFnDsGCtLT_q3P/index.m3u8
+真情SUPER煲,http://caonima.898757.xyz/l/EWMrPQb34iMqNANctD7LEVcWBw6VO1bFfJR3X2e1EGEeuGm6xd6TFWkzGJRV3reN/index.m3u8
 NOW 90s00s,http://caonima.898757.xyz/l/tTpx0mokEGpcQ59Qfl3mzKLQFMpw7draapsT5jVYfdzY9ueiffyMmxDxQEhzEAv9/index.m3u8
-ViuTVsix,http://caonima.898757.xyz/l/q5jOVZ3qGO_nzwlM0iDqGIJYVT27x1ygjLmtTuY6MTD_m7UTBnuaVvW5mwst8qPr/index.m3u8
+RTHK32,http://caonima.898757.xyz/l/uAA9yTnp7htLZBe7VcrWD9P5LreDSJmfLD0_ZmTlhK2TZI1FlNgQmmPWfAVdBZ2Y/index.m3u8
 SUPER FREE,http://caonima.898757.xyz/l/HYKD51D1I8Pkv4HPGLt5vQLOLB2_NKAqh6L3PBZR-UlyUsdVWtdwThp2tPU9q3kI/index.m3u8
+壹新闻,http://caonima.898757.xyz/l/Eu5WGFTvnBk22U3LJvrtmp_i3AYnhMNM0azjijp_GhuefOhoSydVjyEs9ZlzjPAn/index.m3u8
 中天娱乐 CTI Entertaiment,http://caonima.898757.xyz/l/BTphkr6zawFn3_g81-ostooJGrOfgFjL9dNxrR778nd57T53oZq_BTxOduDJD3mq/index.m3u8
-纬来体育台,http://caonima.898757.xyz/l/dvsmZxb7Qvl2AAOodpL0KiN4QNv5_liiwfz69CXe4t_6Q1O2ipZnidBUGy5f8yZ4/index.m3u8
 纬来日本台,http://caonima.898757.xyz/l/W8S1dsuy9vceBPXWzhzC-1ertJPoTps3-j2-uDJ_YSO0xP1q83A4k7AlnkLdQUfc/index.m3u8
-纬来综合台,http://caonima.898757.xyz/l/_uy8ohRJOnvcNMk-VlBVtTo-SSLamGyWk2jdrD_bOS3kvkMoO3ZQqZy9kZ0vP8WR/index.m3u8
+纬来电影台,http://caonima.898757.xyz/l/SAob9mcN4ItGseKmCb5qbteKhJ7S2BmmUxX4fM97FKhbrQE9S1mH5Gg8vllCSRnI/index.m3u8
 龍華經典台,http://caonima.898757.xyz/l/BFYfnFi36zShb93WV6GX_1n1zGNwMVVTDv1tg3YDCFWKflUxfeDz1lU-eFaYajBP/index.m3u8
+龍華洋片台,http://caonima.898757.xyz/l/lYBYt3p2l7YqVibI-kJDR031NRRS1hmZ6VrVqyYdPcGF-dTA6P2iqoVZ65F6uAvu/index.m3u8
 ARIRANG阿里郎頻道,http://caonima.898757.xyz/l/XNkzLwQQO2sydU5qVcnTV3FyHeULYaaZs7SD9zkXyp2f7llfIiF8tgk7nVUR_KEA/index.m3u8
 fun探索娛樂台,http://caonima.898757.xyz/l/fGMq6Pr2Qlf4NS1sMFA5ynI8L_6aakBH6q45r08kHhKdq-OGNEN6aXDniVNnfqdq/index.m3u8
 Global Trekker,http://caonima.898757.xyz/l/fYltiTzd4qDsr-yR9V2aBemny3dmQ5XWZfB-7XQD4oMf_YQnGtPZmfyqC6Cc6x33/index.m3u8
 INULTRA,http://caonima.898757.xyz/l/ML-4narRlACO9D8B1Gg5EWGpuistfNRNR2DewDviQvpSq7Ep7HooNFPDnb7CR_WQ/index.m3u8
 Nice TV 靖天歡樂台,http://caonima.898757.xyz/l/7dalWVXHcl3lNFHDO9YEqpj_uca3rPlsAJFxyGBVq4vif_GC5pi9qMdTzdyc-Tpt/index.m3u8
-OUTtv,http://caonima.898757.xyz/l/bYmvyvzlluKBzASSopQLp0bCBwpH_t3IFIuL3uZ7DL4cvWg86axfGDa_Wgk3QgqK/index.m3u8
 ROCK Entertainment,http://caonima.898757.xyz/l/Za33lG_D4pX8beDysl5KskWxlQ-7Bii1e_wGNADFNORMIhgkyfm63bHaq67GF2JH/index.m3u8
 TVBS精采台,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9NdiB1IqWFZ3dCsdTvxifMcV2mtfEE/index.m3u8
 三立綜合台,http://caonima.898757.xyz/l/NJMyGS1MgpmDcy2Suz5jvgu0bEpqeAXFFxt2mJpgKQhPEtNQZwSR1krhw3EUedN3/index.m3u8
+中天新聞 CTI News,http://caonima.898757.xyz/l/vn6RI6siKYHnF29ri-P-TQ7cw7LVI4CNwK0114i2N6LiL4xI2K4jzABHhOwLLcYn/index.m3u8
 中視,http://caonima.898757.xyz/l/91dHmY8jT6lZzlmhOhG2Ysmy1w7SZ3ePCi7ZwlsH-1Snq1k529Ud9D0rM2NaxOoc/index.m3u8
 人間衛視,http://caonima.898757.xyz/l/R0KY7wYdEVucFwbHac_wixfZKfBbbw6huUFyT_gQjarDSbNCy2bim1XOqQ6ARf5m/index.m3u8
 八大綜藝台,http://caonima.898757.xyz/l/0WSlxM9zuxmo7jQ-t4Y7Nz0p1Uhv2OwTVSQDYpy2vaL9Hf88brfJvZYJSrNFUU6I/index.m3u8
@@ -1747,6 +1363,7 @@ TVBS精采台,http://caonima.898757.xyz/l/3jQsYZus3avM-3Fof0U0P7eIgzvm9ZgBVq9Ndi
 東森購物一台,http://caonima.898757.xyz/l/S0HnorM0mavkH6i1Keryh04dl8rtI7GR1evggohykysD92Rd1h_YSitaST0VkXdM/index.m3u8
 東森購物三台,http://caonima.898757.xyz/l/x9eAdoj_yfXj3dd7OhW7q4vNqdezkQDIDr0-5Iz7OapN0CQkOan-sGBE8cS2znrg/index.m3u8
 東森購物二台,http://caonima.898757.xyz/l/XBzae-96FpnfActqx8mOSfmIPk_e7SjHmqNytw1oU9BTIaD5vUPEI_S7ZSQchmCr/index.m3u8
+東森購物四台,http://caonima.898757.xyz/l/hLDFrUYQT4u0jiHjbDzU4H42WUE29r9PW6haN2Py_rHAF9xhEJXMUQ2bT78hbMtb/index.m3u8
 民視,http://caonima.898757.xyz/l/0meI0lS5VcfH5JUDWSd34ri9sUQlBnl8xx24NieYKWc6LQGrlGb805NaEC_gTq1R/index.m3u8
 民視台灣台,http://caonima.898757.xyz/l/7wQlwd_Yrcf9gXSY8ocectx7W2EVn5m76A6wb2NEDtvncRFHcQuKwsdkO6_5jrW8/index.m3u8
 民視第一台,http://caonima.898757.xyz/l/xkVrcedT0taDV101KhgOKd7oGxsPxR_DAp3gxQeAbNQOCb_EzcSifMVCnUE_VR-h/index.m3u8
@@ -1767,7 +1384,7 @@ TVBS歡樂台,http://caonima.898757.xyz/l/owcxzrIICovlCU5ci3u7DF7gSXDSpN5-7HIbPZ
 靖天育樂台,http://caonima.898757.xyz/l/2kzmbNBQU4ouCdr9-QwKMfZakqJ_f7oS-xxSUS4viQ33UxfuV-xQUSzcrK0r3Vh_/index.m3u8
 靖天資訊台,http://caonima.898757.xyz/l/ZqSmEeFd45q43HsTUinjOPf4UxEj49_9_LXPmyKfhBrUZfslvLYbHiMgqjlmbjHX/index.m3u8
 DreamWorks 夢工廠動畫,http://caonima.898757.xyz/l/mzj_g7rnC1GgCQRSRm4CsWCrocHR5-Sbt8G7sRLxlwDQqIN3j9ocPhd1_n1gA10R/index.m3u8
-ELTV生活英語台,http://caonima.898757.xyz/l/GAIzk2W7uD0vY4r2a0nC-BMiFBWPCr7OeL2O05FGZoURs9rokONDLqfxCnN0e_gp/index.m3u8
+LiveABC互動英語頻道,http://caonima.898757.xyz/l/QM-7FcBtI8cnA2iylxjSCPSUDjsmamIinoMAi8AJRLtpxLSHPPNF2GJVCyWCBsVH/index.m3u8
 MOMO親子台,http://caonima.898757.xyz/l/npe4q7YFE_2oDf6OzzqkONLW2oyhqEMgJXNcIRsUEAaqpzt9oTZPquVKangkN8Kx/index.m3u8
 Nick Jr. 兒童頻道,http://caonima.898757.xyz/l/sKWDj6vjT53rpIF0UBuiX48xS_GEbGVporYZEXFCZXfdBLMg9QDCktFbt3rER9n6/index.m3u8
 尼克兒童頻道,http://caonima.898757.xyz/l/Rl-yXsWbnreoxA03oYFGFwIkksx_McqYvw92DtSvnhPymQzczBA0SILQaPcDWjif/index.m3u8
@@ -1775,12 +1392,9 @@ Nick Jr. 兒童頻道,http://caonima.898757.xyz/l/sKWDj6vjT53rpIF0UBuiX48xS_GEbG
 經典卡通台,http://caonima.898757.xyz/l/6ciosIMG1GWI1h66qyR8oZ28WunIuDnKUjUh5jGlRaW3hum90FZfFROfdWbxZ83y/index.m3u8
 達文西頻道,http://caonima.898757.xyz/l/Fbrnirt7HtM16pICtsIrP2idrKDXCp2kSzv-ekrJqQ_wWdEdQrQ9RA6OSNhpCiVA/index.m3u8
 靖天卡通台,http://caonima.898757.xyz/l/sO8E8Szn8z1gkJf27FkBCTyEgCIQ55ERC1JiE1CjEHB34rdnKI6-5EYm02rmWxd6/index.m3u8
-ABC Australia 澳洲公廣頻道,http://caonima.898757.xyz/l/ZaG98bPEexsuJuZRX3aNteaylWNP6rOdseyckOpl_TGnhMHdYPyspPlHnaGM3NtT/index.m3u8
-Bloomberg TV,http://caonima.898757.xyz/l/QWF30PKU8Hft5ZK5GQKM6QNKHHVxn51_mwmpotiRwS2icIR8DqVqzysrHKswSpmD/index.m3u8
+靖洋卡通Nice Bingo,http://caonima.898757.xyz/l/fvVhLiR3WW-8es6nTskN-M41y5LBLgghH5cT0ITWS07t_aS88lCjHRcKtycEOqpE/index.m3u8
 CNBC Asia 財經台,http://caonima.898757.xyz/l/Vau19tpeQrHoSXnum0DjIcfP1mu-zQcDhwHXZOSxjPqAv1zCrnI1jr6BORhxaJJE/index.m3u8
-DW德國之聲,http://caonima.898757.xyz/l/FBAPs0LZ8aBGRPQAEbrifcP_h9UqElORkoEkceZio5w7sdbH9WY-eJVBaqluCjIb/index.m3u8
 FRANCE24 英文台,http://caonima.898757.xyz/l/S6ez_xejMQfS9j--SQsElWLnBimyVS_AvVGpnI3p6_GTEyxzRfbUDfgNI6py6M78/index.m3u8
-NHK WORLD-JAPAN,http://caonima.898757.xyz/l/QPdBAD0mtSsygkaAqP5MUMlWjWqGyW-BXRdXw-Lmqnyr8plwZSzH7dmtlptG5v70/index.m3u8
 SBN全球財經台,http://caonima.898757.xyz/l/cZ_TCyT5wqts7ngte4BUTQCR-w-EArS1P3mjde7rZL2IrpzvyWVUvWj8xphaK2Co/index.m3u8
 TVBS,http://caonima.898757.xyz/l/LKfz1Z10xupyOIRLeCwk9qZBNj0u2QrRZgHsQwhCgqIMlYXSGVOm88HMcAj75gKh/index.m3u8
 TVBS新聞,http://caonima.898757.xyz/l/Jr3pJ_F1NvrV7ms3f_i01xZFpSh9bORBcVlWb0OohLcQx79ejL0SKgW08IYjV2mJ/index.m3u8
@@ -1795,7 +1409,6 @@ TVBS新聞,http://caonima.898757.xyz/l/Jr3pJ_F1NvrV7ms3f_i01xZFpSh9bORBcVlWb0Ooh
 民視新聞台,http://caonima.898757.xyz/l/5PZ6N1Y2lIj-Qnb0SDkUBSQ6OS2DqTDdmchzcJgqhdNzbjaTQ5NTzmzTysbbPoEA/index.m3u8
 華視新聞,http://caonima.898757.xyz/l/T0IKtlL3XfKfY_KhsjMMS6OWCIjdjCphOvBADVOx9_PZXszdVbXrCKmQIw27T6Ur/index.m3u8
 鏡電視新聞台,http://caonima.898757.xyz/l/ag3lMl9bkdz0M5KjCMEabcyNsB13MCWKt4Foere9LZHuYHJsYV2Xi_WY1k671SBs/index.m3u8
-getwin sport運動台,http://caonima.898757.xyz/l/rMjd1zL0riYse3o2i1p5T1HzFgbi8XLRLCXtweP02qDtPDM80e4Rmbo2utVXoQr7/index.m3u8
 Pet Club TV,http://caonima.898757.xyz/l/B3_PYv3bnYBq39xKRd3sQvHy8PSrUVyVeFIK4QPxT5GDRW8KLu0GRgkyAOzDjIEG/index.m3u8
 TRACE Sport Stars,http://caonima.898757.xyz/l/zd8KNnAq9hbn98GSo_pfBTNCV0iPAJg0fds7052cPrEzLdZUmnt901FifC18NOF3/index.m3u8
 博斯無限二台,http://caonima.898757.xyz/l/MMQPu99IwpDFjXS7a8DBQpGAsGXkXWWmYHqETo1HbdLZUEB_DfQzen-htWkmRZ-l/index.m3u8
@@ -1808,7 +1421,6 @@ TRACE Sport Stars,http://caonima.898757.xyz/l/zd8KNnAq9hbn98GSo_pfBTNCV0iPAJg0fd
 博斯魅力台,http://caonima.898757.xyz/l/j-qMjrn6rFPW6neYFnf0Cf9t0qtnes8Nxn0bjMlMp9Rix5O5NISVRScJU32H7EZm/index.m3u8
 時尚運動X,http://caonima.898757.xyz/l/oQxAOOos3J-lyOaCb54fNPsSB4pfOVTaD5zoOPFqZFNOPL_lyWCcf-hXLlfX_H9i/index.m3u8
 智林體育台,http://caonima.898757.xyz/l/dPL316PUCGiK0lXS55Ys-MrpDu4PQ1ISfOAEo5XdAYKRnonMag64-6BK4Trm9am3/index.m3u8
-車迷TV,http://caonima.898757.xyz/l/-NWQW7ayMk348tOiw18G2u-sJ2F24WGGA4Z4OHu3_832sblLnm74Pi8em2shburZ/index.m3u8
 CI 罪案偵查頻道,http://caonima.898757.xyz/l/s1gBoSCWZoTt-J7UC3NFdZjAkdasQH__ei5qxuQJLL5hHTQQkGiXK2PBuGhCnAVX/index.m3u8
 History 歷史頻道,http://caonima.898757.xyz/l/CrvoO1NR6X4F_lGC9QFYp2wPJTu64t0XbHVzZx2n8wINA29dpeddYtTLOHSExNr2/index.m3u8
 Love Nature,http://caonima.898757.xyz/l/uHYrhLnI7_jaExTGDzMB1p_26BcA-3Zoc4VvEIVQ2NA9MxCqdd67Gl1p8dBDYm9_/index.m3u8
@@ -1817,10 +1429,12 @@ TV5MONDE STYLE HD 生活時尚,http://caonima.898757.xyz/l/EoXga3O6SjHFKowsYfbRY
 亞洲旅遊台,http://caonima.898757.xyz/l/kKSuqapIqPesvI4MBQg8y1MFfeDAJpeiTv2NZ4ca4FgJPR5DY7uwpGCRjb4DkXNG/index.m3u8
 愛爾達生活旅遊台,http://caonima.898757.xyz/l/x8bVv1k4q9WhtpTKr_M-ENHOK3PhNrJSLNAIlJXSyAZRiThGJk2-x3oOu4h_GhWU/index.m3u8
 民視旅遊台,http://caonima.898757.xyz/l/7jYJxzSQRIJlI16zm3gUBOb0tyAfy3I1WK7Oi6vZeFfRuP6qLlhEGoadGFut5ezy/index.m3u8
+滾動力rollor,http://caonima.898757.xyz/l/vy3CU5C0AaoVGiUw6SVb_cVIiK4TKOQjw-0Sx72rM6vIiPg5AVfNT1lpeZA5KQGn/index.m3u8
 amc電影台,http://caonima.898757.xyz/l/LFyj9Uv8rCqY_BP0gHbOdS9qeZ8gEEQipZePzladUdDYxwsgtGCfZ6RJI7AudoYX/index.m3u8
 CinemaWorld,http://caonima.898757.xyz/l/DE_skhCaAAWm_tUcSdFMItv2ZtYZvt76snae57SKMYAkyLoNKjJ76LGGnxm0Z9sA/index.m3u8
 HITS頻道,http://caonima.898757.xyz/l/HtixQu_abRieyyIKMQQ1qa_nhUzWrT3O-ds4C9RHXW_4UfOvQNrEnYTTaaI92SVb/index.m3u8
 My Cinema Europe HD 我的歐洲電影,http://caonima.898757.xyz/l/1h94ygj_cRvqP2OV5OCzAa4Yor7HudWWD2abaCFAquJIJhpFm0iiayHTYXQt15qq/index.m3u8
+wedotv Movies,http://caonima.898757.xyz/l/phxiLeBhSxLXzMQeYqStZ58uzxt6Yx8wH4ZNKH1lvgQbseuXiFqlzQc8MVIzfEV3/index.m3u8
 八大精彩台,http://caonima.898757.xyz/l/4oF3WyvwVyGNruime1dLdLlmsAaYvYaMCoWV2DI3UoF189pH46OlLe_vwgcrfR_h/index.m3u8
 公視戲劇,http://caonima.898757.xyz/l/hcxtglT1B4N2PxzdKLWXrwondoC6-l0aGyCPSUnQoBBPnpXywKgz9GJY9TXD2d88/index.m3u8
 影迷數位紀實台,http://caonima.898757.xyz/l/kNYpmbGRol5GjTO9r2JBf2ftlJkngx-w1I0v6j1Y-lodJiloOGTTMNVXZsmb7bEG/index.m3u8
@@ -1836,6 +1450,8 @@ My Cinema Europe HD 我的歐洲電影,http://caonima.898757.xyz/l/1h94ygj_cRvqP
 靖洋戲劇台,http://caonima.898757.xyz/l/AEvoh6qLokAcfefLFxrBPb0pw7lEYOPSqBr7Cp5nSyTjRPsaWk4AXRHT7lJzqaNY/index.m3u8
 國會頻道1,http://caonima.898757.xyz/l/UVbfaJ-_F_2AZLuGT3hBAU9cpGaHpKzD-nSf-4U2hJQ0aXXLr3a-AwTDLEQvMB16/index.m3u8
 國會頻道2,http://caonima.898757.xyz/l/8HraVbvFmVo6wgrlHHwY_BPNmUSADrRH4uOcAB8iGTcKNRE5Sz1hXaoQGEOWZwEu/index.m3u8
+东森幼幼 Yoyo TV,http://caonima.898757.xyz/l/EvcLPaa76TLtTmjQFSro5KOXhn3oGZBvPZmYUbWdt4X8wHgUf3q5s3xVmv2imPen/index.m3u8
+美亚电影,http://caonima.898757.xyz/l/T0c460B_fZZ49pZyLh5CAv79tpsnSMXZ-_jpXWatZxuCG8yoIr7HMnJbym1XMox9/index.m3u8
 🇹🇼台湾频道[挂梯],#genre#
 TVBS HD,http://50.7.233.114:8278/tvbs/playlist.m3u8
 中天娱乐 CTI Entertaiment,http://50.7.233.114:8278/ctient/playlist.m3u8
@@ -1871,6 +1487,7 @@ Elta體育2台,http://50.7.233.114:8278/eltasport2_twn/playlist.m3u8
 寰宇新聞台,http://50.7.233.114:8278/huanyuxinwen_twn/playlist.m3u8
 中視新聞台,http://50.7.233.114:8278/zhongshinews_twn/playlist.m3u8
 DAZN 1,http://50.7.233.114:8278/dazn1_twn/playlist.m3u8
+动物星球,http://50.7.233.114:8278/animalplanet_twn/playlist.m3u8
 纬来体育,https://iptv.yang-1989.xyz/tw/kmph6w.m3u8
 纬来日本,https://iptv.yang-1989.xyz/tw/4rkp8b.m3u8
 纬来电影,https://iptv.yang-1989.xyz/tw/s5v4aq.m3u8
@@ -2042,6 +1659,7 @@ Banijay Mr Bean Animé,https://amg00627-amg00627c31-rakuten-fr-3991.playouts.now
 愤怒的小鸟,https://huyazhibo.de5.net/?id=22487821
 我的世界,https://huyazhibo.de5.net/?id=374579
 开心锤锤动漫,https://douyuu.pages.dev/douyu/9018297
+茶啊二中,https://douyuu.pages.dev/douyu/2925610
 ⚽体育频道,#genre#
 NHL FAST,https://nhl-firetv.amagi.tv/playlist1080p.m3u8
 FB TV,http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
@@ -2056,7 +1674,7 @@ Tennis Channel 2,https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
 T Sports 7,https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 Swerve Combat,https://linear-253.frequency.stream/mt/roku/253/hls/master/playlist.m3u8
 SportsGrid,https://sportsgrid-tribal.amagi.tv/playlist.m3u8
-Sportitalia Solocalcio,https://distribution.sportitalialive.it/sportitalia/sisolocalcio_abr/playlist.m3u8
+Sportivnyy,https://live-3.otcnet.ru/sportivny/index.m3u8
 Sport (Slovakia),http://88.212.15.50/live/test_rtvs_sport_hevc/playlist.m3u8
 Sport 2 (Slovakia),http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/cme-sk-sport2-sk/live_fullhd
 Sport 1 (Hungary),http://88.212.7.14/live/sport1_hun/index.m3u8
@@ -2084,7 +1702,6 @@ MTRSPT,https://amg02873-kravemedia-mtrspt1-sportstribal-ajosc.amagi.tv/playlist/
 Trace Sport,https://lightning-tracesport-samsungau.amagi.tv/playlist.m3u8
 BEK TV Sports West,https://cdn3.wowza.com/5/ZWQ1K2NYTmpFbGsr/BEK-WOWZA-1/smil:BEKPRIMEW.smil/playlist.m3u8
 Turkmenistan Sport,http://217.174.225.146/hls/ch004_720/index.m3u8
-ACI Sport TV,https://webstream.multistream.it/memfs/e2cb3629-c1a2-495b-b43a-9eb386f04ed8.m3u8
 Arryadia,http://149.100.11.252:8000/play/a065/index.m3u8
 Red Bull TV,https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master_1660.m3u8
 Africa 24 Sport,https://africa24.vedge.infomaniak.com/livecast/ik:africa24sport/manifest.m3u8
@@ -2124,6 +1741,7 @@ STUDIO,https://live-evg8.tv360.bitel.com.pe/bitel/studiotvhuanta/playlist.m3u8
 B4U Bhojpuri Plus,https://cc-t2mudtkmuz4wb.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-t2mudtkmuz4wb/B4U_Bhojpuri/master.m3u8
 Bollywood Classic Romania,https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
 Colors Cineplex,https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
+HTVC Movies,https://dethich.pw/htvcphim/index.m3u8
 Pitaara,https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/index.m3u8
 Rodnoe Kino,https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 SL 1,https://slonehls.wns.live/hls/stream.m3u8
@@ -2156,6 +1774,7 @@ The Movie Club +2,https://d3gnyty2vddhsg.cloudfront.net/v1/master/3722c60a815c19
 强森专场,https://huyazhibo.de5.net/?id=21059581
 斯坦森专场,https://huyazhibo.de5.net/?id=21059588
 马东锡专场,https://huyazhibo.de5.net/?id=21059556
+灾难片系列,https://huyazhibo.de5.net/?id=23728647
 贺岁片系列,https://huyazhibo.de5.net/?id=11601986
 科幻片系列,https://huyazhibo.de5.net/?id=11352965
 丧尸片系列,https://huyazhibo.de5.net/?id=24314160
@@ -2273,6 +1892,9 @@ CGTN俄语,https://0472.org/hls/cgtne.m3u8?3.24.170:5140
 CGTN俄语,https://0472.org/hls/cgtne.m3u8
 CGTN记录,https://0472.org/hls/cgtnd.m3u8?3.24.120:5140
 CGTN记录,https://0472.org/hls/cgtnd.m3u8
+CEC汉语文化,http://play.cec-tv.com.cn/channel/cec-tv1.m3u8
+CEC国际旅游,http://play.cec-tv.com.cn/channel/cec-tv2.m3u8
+CEC国际健康,http://play.cec-tv.com.cn/channel/cec-tv4.m3u8
 湖南卫视4K,http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
 东方卫视4K,http://bp-resource-dfl.bestv.cn/148/3/video.m3u8
 浙江卫视4K,http://ali-xwl.cztv.com/live/channel4k2160p.m3u8
@@ -2286,8 +1908,6 @@ CGTN记录,https://0472.org/hls/cgtnd.m3u8
 解说,https://douyuu.pages.dev/douyu/9986305
 擦边,https://douyuu.pages.dev/douyu/10205199
 车模,https://douyuu.pages.dev/douyu/9837104
-饭拍,https://douyuu.pages.dev/douyu/10308234
-钓鱼,https://douyuu.pages.dev/douyu/10616765
 热舞,https://huyazhibo.de5.net/?id=880351
 模特,https://huyazhibo.de5.net/?id=18501378
 乡野,https://huyazhibo.de5.net/?id=21969336
@@ -2298,7 +1918,6 @@ CGTN记录,https://0472.org/hls/cgtnd.m3u8
 动画大师姐,https://douyuu.pages.dev/douyu/9742136
 立秋动画,https://douyuu.pages.dev/douyu/10351891
 天才大熊猫啊,https://douyuu.pages.dev/douyu/10646699
-绘说篮球C,https://douyuu.pages.dev/douyu/9401305
 CCTV1,webview://https://yangshipin.cn/tv/home?pid=600001859
 CCTV2,webview://https://yangshipin.cn/tv/home?pid=600001800
 CCTV3,webview://https://yangshipin.cn/tv/home?pid=600001801
@@ -2567,7 +2186,6 @@ CCTV6,webview://https://m.1905.com/m/cctv6/gzh/?home
 盐城一套,webview://https://www.0515yc.cn/folder147/folder148/folder156/
 扬州新闻,https://yztv-wshls.yzbtv.cn/live/8bb.m3u8
 扬州民生,https://yztv-wshls.yzbtv.cn/live/8bd.m3u8
-扬州江都,https://yztv-wshls.yzbtv.cn/live/8c1.m3u8
 泰州-1,http://stream1.mytaizhou.net/xwzhnew/playlist.m3u8
 泰州-2,http://stream1.mytaizhou.net/jjshnew/playlist.m3u8
 泰州-3,http://stream1.mytaizhou.net/ysylnew/playlist.m3u8
@@ -2641,6 +2259,8 @@ CCTV6,webview://https://m.1905.com/m/cctv6/gzh/?home
 芜湖新闻综合,webview://https://www.wuhubtv.com/folder1194/
 芜湖生活,webview://https://www.wuhubtv.com/folder1194/?ujs=JCQoJy5uYXZMaXN0IGFbdGl0bGU9IueUn+a0u+mikemBkyJdJykuY2xpY2soKQ==
 淮北新闻综合,webview://https://www.hbnews.net/tv/
+淮北新闻综合,https://vms-x.hbnews.net/video/xwzh/index.m3u8
+淮北经济生活,https://vms-x.hbnews.net/video/JJSH/index.m3u8
 铜陵新闻综合,webview://http://wxfx.tlbts.com/mag/livevideo/v1/video/wapVideoView?id=56
 阜阳新闻综合,webview://https://web.guangdianyun.tv/tv/2851?uin=2577
 阜阳生活,webview://https://web.guangdianyun.tv/tv/2853?uin=2577
@@ -2894,7 +2514,6 @@ GRTN生活频道,webview://https://www.gdtv.cn/tvChannelDetail/102
 GRTN健康频道,webview://https://www.gdtv.cn/tvChannelDetail/99
 香港卫视,webview://https://www.hkstv.tv/live
 广州综合,http://tencentplaygzrb01.gztv.com/live/zonghes.m3u8
-广州新闻,http://tencentplaygzrb01.gztv.com/live/xinwen.m3u8
 广州南国都市,http://tencentplaygzrb01.gztv.com/live/nanguodushi.m3u8
 广州综合,webview://https://app.gztv.com/plusshare/#/tvDetail?code=3001
 广州新闻,webview://https://app.gztv.com/plusshare/#/tvDetail?code=3002
@@ -3064,6 +2683,7 @@ CETV4,webview://https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca9
 西安移动电视,webview://https://v.xiancity.cn/folder8/
 铜川综合,webview://https://www.tcsrm.cn/tvradio/tczhpd.html
 咸阳综合,webview://https://www.sxxynews.com.cn/tvradio/xyzhpd.html
+商洛综合,https://player4.juyun.tv/camera/171844138.m3u8
 延安综合,https://srs.yanews.cn/video/YATV-1/index.m3u8
 延安公共,https://srs.yanews.cn/video/YATV-2/index.m3u8
 榆林综合,webview://https://v.ylrb.com/2/2tsp/zb/dszb/336843.shtml
@@ -3101,4 +2721,4 @@ CETV4,webview://https://tv.gxtv.cn/channel/channelivePlay_67eace939278435bb4bca9
 阿克苏党员教育,webview://https://web.guangdianyun.tv/tv/2234?uin=3643
 布尔津汉语,webview://https://web.guangdianyun.tv/tv/3366?uin=4239
 
-# 更新时间:2026/11/29 17:17:26
+# 更新时间:2026/11/30 00:10:51
