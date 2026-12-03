@@ -19,10 +19,6 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: |
-          pip install -r requirements.txt
-
       - name: Run convert script
         run: python main.py
 
@@ -33,3 +29,4 @@ jobs:
           git add .
           git commit -m "Auto update $(date +'%Y-%m-%d %H:%M')" || echo "No changes"
           git push
+
