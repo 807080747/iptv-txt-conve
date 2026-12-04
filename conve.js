@@ -10,7 +10,7 @@ const SOURCE_LIST = [
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/q1017673817/iptvz/refs/heads/main/%E7%BB%84%E6%92%AD_%E6%B2%B3%E5%8D%97%E7%94%B5%E4%BF%A1.txt"
   },
   {
-    url: "http://ke.html-5.me/i/58870.txt"
+    url: "https://cnb.cool/kingmax1688/iptv/-/git/raw/main/output/iptv.txt"
   },
   {
     url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
