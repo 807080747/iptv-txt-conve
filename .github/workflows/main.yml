@@ -26,6 +26,11 @@ jobs:
           restore-keys: |
             ${{ runner.os }}-node-
 
+      # 【先同步远端！】
+      - name: Sync remote
+        run: |
+          git pull origin main
+
       - name: Install dependencies
         run: |
           npm install p-limit
@@ -38,10 +43,9 @@ jobs:
           git config --local user.name "github-actions[bot]"
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git add live.txt
-          git pull --rebase -X theirs
-          git commit -m "Auto update iptv list $(date +'%Y%m%d %H:%M:%S')" || echo "无变更跳过提交"
+          if git diff --cached --quiet; then
+            echo "无变更跳过提交"
+            exit 0
+          fi
+          git commit -m "Auto update iptv list $(date +'%Y%m%d %H:%M:%S')"
           git push
-
-
-
-
