@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: ""
+    url: "http://88.is-great.org/8/i/18816.txt"
   },
   {
     url: "https://freetv.us.ci/live.m3u"
