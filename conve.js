@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: "http://88.is-great.org/8/i/18816.txt"
+    url: "https://gh-proxy.org/https://raw.githubusercontent.com/jinzhe333/huashijie-share/refs/heads/main/huashijie.m3u"
   },
   {
     url: "https://freetv.us.ci/live.m3u"
