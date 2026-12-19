@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: "http://39.103.61.252:1230//hsj_live.php?token=28ac208ab34373b02f76de624851fabf"
+    url: "11"
   },
   {
     url: "https://freetv.us.ci/live.m3u"
