@@ -10,6 +10,9 @@ const SOURCE_LIST = [
     url: "https://freetv.us.ci/live.m3u"
   },
   {
+    url: "https://codeberg.org/leegood/iptv/raw/commit/82b3c9c7609746deadd4f4654fe71cc8fe6c5603/mytv.m3u"
+  },
+  {
     url: "https://cnb.cool/kingmax1688/iptv/-/git/raw/main/output/iptv.txt"
   },
   {
