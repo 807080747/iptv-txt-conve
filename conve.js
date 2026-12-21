@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: "144444"
+    url: "https://streamshare.wireway.ch/download/434nnyfs"
   },
   {
     url: "https://freetv.us.ci/live.m3u"
