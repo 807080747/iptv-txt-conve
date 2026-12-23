@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: "111111"
+    url: "https://hrtv.118138.xyz/tv_proxy.m3u"
   },
   {
     url: "https://freetv.us.ci/live.m3u"
@@ -19,7 +19,7 @@ const SOURCE_LIST = [
     url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
   },
   {
-    url: "https://hrtv.118138.xyz/tv_proxy.m3u"
+    url: "1111"
   },
   {
     url: "https://seep.eu.org/https://raw.githubusercontent.com/buhanzhe/webSourceM3U8/refs/heads/main/webview.txt"
