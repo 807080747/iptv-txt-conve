@@ -19,7 +19,7 @@ const SOURCE_LIST = [
     url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
   },
   {
-    url: "https://streamshare.wireway.ch/download/9cizx754"
+    url: "https://freetv.us.ci/live.m3u"
   },
   {
     url: "https://seep.eu.org/https://raw.githubusercontent.com/buhanzhe/webSourceM3U8/refs/heads/main/webview.txt"
