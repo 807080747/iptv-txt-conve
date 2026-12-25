@@ -7,7 +7,7 @@ const SOURCE_LIST = [
     url: "https://hrtv.118138.xyz/tv_proxy.m3u"
   },
   {
-    url: "https://freetv.us.ci/live.m3u"
+    url: "https://gh-proxy.org/https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/refs/heads/main/all.m3u"
   },
   {
     url: "https://codeberg.org/leegood/iptv/raw/commit/82b3c9c7609746deadd4f4654fe71cc8fe6c5603/mytv.m3u"
