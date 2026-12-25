@@ -16,7 +16,7 @@ const SOURCE_LIST = [
     url: "https://cnb.cool/kingmax1688/iptv/-/git/raw/main/output/iptv.txt"
   },
   {
-    url: "https://streamshare.wireway.ch/download/33j06xw5"
+    url: "https://nb.xymm.de5.net/0ybmli/https://iptv.445569.xyz/live.m3u"
   },
   {
     url: "https://freetv.us.ci/live.m3u"
