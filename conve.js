@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: "https://nb.xymm.de5.net/0ybmli/https://rj.807080747.workers.dev/"
+    url: "111111"
   },{
     url: "https://hrtv.118138.xyz/tv_proxy.m3u"
   },
