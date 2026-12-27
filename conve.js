@@ -6,7 +6,7 @@ const SOURCE_LIST = [
   {
     url: "111111"
   },{
-    url: "https://hrtv.118138.xyz/tv_proxy.m3u"
+    url: "http://xiang.hyperphp.com/migu.txt"
   },
   {
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/refs/heads/main/all.m3u"
