@@ -4,7 +4,7 @@ const fs = require('fs');
 // =========配置区=========
 const SOURCE_LIST = [
   {
-    url: "111111"
+    url: "https://gh-proxy.com/https://raw.githubusercontent.com/mamxura-beep/KURDISH-TV-CHANNELS/refs/heads/main/kurdish_tv_radio_m3u_playlist.m3u"
   },{
     url: "http://xiang.hyperphp.com/migu.txt"
   },
