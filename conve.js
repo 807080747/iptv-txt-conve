@@ -6,7 +6,7 @@ const SOURCE_LIST = [
   {
     url: "https://gh-proxy.com/https://raw.githubusercontent.com/mamxura-beep/KURDISH-TV-CHANNELS/refs/heads/main/kurdish_tv_radio_m3u_playlist.m3u"
   },{
-    url: "http://xiang.hyperphp.com/migu.txt"
+    url: "https://gh-proxy.org/https://raw.githubusercontent.com/807080747/fgh/refs/heads/main/quan.txt"
   },
   {
     url: "https://gh-proxy.org/https://raw.githubusercontent.com/Samhouston010/persiana-tv-epg/refs/heads/main/all.m3u"
